@@ -1,0 +1,3 @@
+namespace DGVeRe.Models;
+
+public sealed class ChuyenXe { public int MaChuyen { get; set; } public int MaTuyen { get; set; } public int MaXe { get; set; } public string DiemDi { get; set; } = ""; public string DiemDen { get; set; } = ""; public string TenNhaXe { get; set; } = ""; public string BienSo { get; set; } = ""; public string LoaiXe { get; set; } = ""; public int SoGhe { get; set; } public DateTime GioKhoiHanh { get; set; } public decimal GiaCoBan { get; set; } public string TrangThai { get; set; } = "MoBan"; public DateTime? GioDenDuKien { get; set; } public decimal GiaHienThi { get; set; } }
