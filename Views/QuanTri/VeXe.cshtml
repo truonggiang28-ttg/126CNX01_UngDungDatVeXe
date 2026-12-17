@@ -1,0 +1,7 @@
+@model List<VeXe>
+@{ ViewData["Title"]="Vé và thanh toán"; }
+<section class="dau-muc"><span class="nhan">QUẢN TRỊ</span><h1>Vé & trạng thái thanh toán</h1><p>Kiểm tra vé đã đặt và cập nhật trạng thái thanh toán mô phỏng.</p></section>
+
+<div class="the bang-trang muc-nho"><div class="bang-cuon"><table><thead><tr><th>Mã vé</th><th>Hành khách</th><th>Chuyến</th><th>Điểm đón / ghế</th><th>Số tiền</th><th>Thao tác</th></tr></thead><tbody>
+@foreach(var ve in Model.Take(200)){<tr><td><strong>@ve.MaDatCho</strong><small>@ve.ThoiGianDat.ToString("dd/MM/yyyy")</small></td><td>@ve.HoTenHanhKhach</td><td>@ve.DiemDi → @ve.DiemDen<small>@ve.TenNhaXe</small></td><td>@ve.TenTramDon · @ve.MaGhe</td><td>@ve.SoTien.ToString("N0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")) đ</td><td><form asp-action="CapNhatVe" method="post" class="hang-cap-nhat"><input type="hidden" name="maVe" value="@ve.MaVe"/><select name="trangThai"><option value="ChoThanhToan" selected="@(ve.TrangThaiThanhToan=="ChoThanhToan")">Chờ thanh toán</option><option value="DaThanhToan" selected="@(ve.TrangThaiThanhToan=="DaThanhToan")">Đã thanh toán</option><option value="DaHuy" selected="@(ve.TrangThaiThanhToan=="DaHuy")">Đã hủy</option></select><button class="nut nut-phu nut-nho">Lưu</button></form></td></tr>}
+</tbody></table></div></div>

@@ -1,0 +1,31 @@
+@model List<BaoCaoKhan>
+@{ViewData["Title"]="Cảnh báo khẩn cấp";var canXuLy=Model.Count(b=>b.TrangThai!="DaXuLy");}
+<section class="dau-muc"><span class="nhan">TRUNG TÂM ĐIỀU HÀNH</span><h1>Cảnh báo nghi ngờ lệch tuyến</h1>
+<p>Có <strong>@canXuLy</strong> báo cáo đang chờ xử lý. Danh sách tự nhận số thông báo mới mỗi 20 giây; tải lại trang để xem nội dung mới.</p></section>
+
+<div class="the muc-nho">
+ <div class="tieu-de-hang"><h2>Thông báo từ hành khách</h2><a class="nut nut-phu" asp-action="BaoCaoKhan">↻ Làm mới danh sách</a></div>
+ @if(Model.Count==0){<p class="chu-mo">Chưa có báo cáo nào.</p>}
+ @foreach(var baoCao in Model)
+ {
+   <article class="muc-bao-cao @(baoCao.TrangThai=="DaXuLy" ? "da-xu-ly" : "can-xu-ly")">
+    <div class="tieu-de-hang"><div>
+       <span class="nhan">#@baoCao.MaBaoCao · @baoCao.ThoiGianBao.ToString("dd/MM/yyyy HH:mm")</span>
+       <h3>@baoCao.TenNhaXe · @baoCao.BienSo</h3>
+       <p class="chu-mo">@baoCao.DiemDi → @baoCao.DiemDen · @baoCao.HoTenNguoiBao · @baoCao.SoDienThoaiNguoiBao</p>
+     </div><span class="nhan-trang-thai">@(baoCao.TrangThai switch {"Moi"=>"Mới","DangXuLy"=>"Đang xử lý",_=>"Đã xử lý"})</span></div>
+    <p><strong>Khách báo:</strong> @baoCao.MoTa</p>
+    @if(!string.IsNullOrWhiteSpace(baoCao.ViTriThongBao)){<p><strong>Vị trí tự khai báo:</strong> @baoCao.ViTriThongBao</p>}
+    @if(!string.IsNullOrWhiteSpace(baoCao.GhiChuXuLy)){<p class="chu-mo"><strong>Phản hồi:</strong> @baoCao.GhiChuXuLy</p>}
+    @if(baoCao.TrangThai!="DaXuLy")
+    {
+       <form asp-action="XuLyBaoCaoKhan" method="post" class="bieu-mau">
+        <input type="hidden" name="maBaoCao" value="@baoCao.MaBaoCao" />
+        <label>Ghi chú xử lý<input name="ghiChuXuLy" maxlength="600" value="@baoCao.GhiChuXuLy" placeholder="Ví dụ: đã gọi nhà xe để xác minh, đang liên lạc tài xế..." /></label>
+        <div class="nhom-nut"><button class="nut nut-phu" name="trangThai" value="DangXuLy">Đang xử lý</button><button class="nut nut-chinh" name="trangThai" value="DaXuLy">Đánh dấu đã xử lý</button></div>
+       </form>
+    }
+   </article>
+ }
+</div>
+<p class="chu-mo">Cảnh báo do khách hàng tự gửi, <strong>chưa được hệ thống xác minh GPS</strong>. Nhân viên cần kiểm tra với nhà xe trước khi kết luận xe đi lệch tuyến.</p>

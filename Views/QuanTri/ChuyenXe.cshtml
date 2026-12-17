@@ -1,0 +1,17 @@
+@model List<ChuyenXe>
+@{ ViewData["Title"]="Quản lý chuyến xe"; var cacTuyen=(List<TuyenDuong>)ViewBag.CacTuyen; var cacXe=(List<XeKhach>)ViewBag.CacXe; var banGhi=Model.FirstOrDefault(t=>t.MaChuyen.ToString()==Context.Request.Query["sua"].ToString()); }
+<section class="dau-muc"><span class="nhan">QUẢN TRỊ</span><h1>Quản lý chuyến xe</h1><p>Mỗi chuyến gắn một tuyến và một xe; nhà xe vận hành được xác định qua xe.</p></section>
+
+<div class="luoi-quan-tri muc-nho"><section class="the"><h2>@(banGhi is null?"Thêm chuyến":"Sửa chuyến")</h2><form asp-action="LuuChuyen" method="post" class="bieu-mau">
+<input type="hidden" name="MaChuyen" value="@(banGhi?.MaChuyen ?? 0)" />
+<label>Tuyến đường<select name="MaTuyen">@foreach(var tuyen in cacTuyen){<option value="@tuyen.MaTuyen" selected="@(tuyen.MaTuyen==banGhi?.MaTuyen)">@tuyen.DiemDi → @tuyen.DiemDen</option>}</select></label>
+<label>Xe và nhà xe<select name="MaXe">@foreach(var xe in cacXe){<option value="@xe.MaXe" selected="@(xe.MaXe==banGhi?.MaXe)">@xe.BienSo · @xe.TenNhaXe</option>}</select></label>
+<label>Giờ khởi hành<input type="datetime-local" name="GioKhoiHanh" value="@(banGhi?.GioKhoiHanh.ToString("yyyy-MM-ddTHH:mm")??DateTime.Now.AddDays(1).ToString("yyyy-MM-ddTHH:mm"))" required /></label>
+<label>Giờ đến dự kiến<input type="datetime-local" name="GioDenDuKien" value="@(banGhi?.GioDenDuKien?.ToString("yyyy-MM-ddTHH:mm") ?? DateTime.Now.AddDays(1).AddHours(3).ToString("yyyy-MM-ddTHH:mm"))" required /></label>
+<label>Giá cơ bản (đ)<input type="number" min="1000" step="1000" name="GiaCoBan" value="@(banGhi?.GiaCoBan ?? 150000)" required /></label>
+<label>Trạng thái<select name="TrangThai"><option value="MoBan" selected="@(banGhi?.TrangThai!="TamDung")">Mở bán</option><option value="TamDung" selected="@(banGhi?.TrangThai=="TamDung")">Tạm dừng</option></select></label>
+<button class="nut nut-chinh">Lưu chuyến</button>
+@if (banGhi is not null) { <a class="nut nut-phu" asp-action="ChuyenXe">Hủy sửa · Thêm mới</a> }
+</form></section><section class="the"><h2>Danh sách chuyến (@Model.Count)</h2><div class="bang-cuon"><table><thead><tr><th>Tuyến</th><th>Nhà xe</th><th>Khởi hành</th><th>Giá</th><th></th></tr></thead><tbody>
+@foreach(var chuyen in Model.Take(100)){<tr><td><strong>@chuyen.DiemDi → @chuyen.DiemDen</strong><small>@chuyen.BienSo</small></td><td>@chuyen.TenNhaXe</td><td>@chuyen.GioKhoiHanh.ToString("dd/MM HH:mm")</td><td>@chuyen.GiaCoBan.ToString("N0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")) đ</td><td><a class="lien-ket" asp-action="ChuyenXe" asp-route-sua="@chuyen.MaChuyen">Sửa</a></td></tr>}
+</tbody></table></div></section></div>
