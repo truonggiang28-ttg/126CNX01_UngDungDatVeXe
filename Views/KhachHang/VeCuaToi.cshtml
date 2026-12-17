@@ -1,0 +1,24 @@
+@model List<VeXe>
+@{ ViewData["Title"] = "Vé của tôi"; }
+<section class="dau-muc"><span class="nhan">HÀNH TRÌNH ĐÃ LƯU</span><h1>Vé của tôi</h1><p>Mọi chuyến đi trong một nơi. Xem thông tin, in vé và gửi phản hồi về hành trình.</p></section>
+<div class="tieu-de-hang"><h2>@Model.Count vé đã ghi nhận</h2><a class="nut nut-phu nut-nho" asp-action="TimChuyenXe">+ Đặt chuyến mới</a></div>
+<div class="danh-sach-chuyen">
+    @foreach (var ve in Model)
+    {
+        var trangThai = ve.TrangThaiThanhToan switch { "DaThanhToan" => "Đã thanh toán", "DaHuy" => "Đã hủy", _ => "Chờ thanh toán" };
+        var mauTrangThai = ve.TrangThaiThanhToan switch { "DaThanhToan" => "da-tra", "DaHuy" => "da-huy", _ => "" };
+        <article class="the ve-lich-su">
+            <div class="khoi-chuyen">
+                <div class="tren-the"><span class="nhan-nha-xe">@ve.TenNhaXe · @ve.MaDatCho</span><span class="trang-thai-ve @mauTrangThai">@trangThai</span></div>
+                <h3>@ve.DiemDi <span>→</span> @ve.DiemDen</h3>
+                <p class="chu-mo">Khởi hành @ve.GioKhoiHanh.ToString("HH:mm · dd/MM/yyyy") · Ghế <strong>@ve.MaGhe</strong></p>
+                <p class="chu-mo">Điểm đón: @ve.TenTramDon</p>
+            </div>
+            <div class="chuyen-gia"><strong>@ve.SoTien.ToString("N0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")) đ</strong><a class="nut nut-chinh" asp-action="XemVe" asp-route-id="@ve.MaVe">@await Html.PartialAsync("_BieuTuong", "ticket") Xem vé điện tử</a><a class="lien-ket" asp-action="BaoCaoLechTuyen" asp-route-maVe="@ve.MaVe">Báo cáo hành trình</a></div>
+        </article>
+    }
+    @if (Model.Count == 0)
+    {
+        <div class="the trong"><span class="bieu-tuong-trong">@await Html.PartialAsync("_BieuTuong", "ticket")</span><h2>Hành trình đầu tiên đang chờ bạn</h2><p>Bạn chưa có vé nào. Bắt đầu bằng cách chọn một chuyến xe phù hợp.</p><a class="nut nut-chinh" asp-action="TimChuyenXe">Tìm chuyến ngay</a></div>
+    }
+</div>

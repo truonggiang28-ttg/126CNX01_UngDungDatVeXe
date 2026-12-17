@@ -1,0 +1,19 @@
+@model BaoCaoKhanViewModel
+@{ViewData["Title"]="Báo cáo khẩn cấp";var ve=Model.VeXe;}
+<section class="dau-muc"><span class="nhan">AN TOÀN HÀNH TRÌNH</span><h1>Thông báo an toàn hành trình</h1>
+<p>Chuyến: @ve.DiemDi → @ve.DiemDen · @ve.TenNhaXe · biển số @ve.BienSo</p></section>
+<div class="luoi-dat-ve"><section class="the">
+ <div class="dau-the"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "alert")</span><div><h2>Báo cáo nghi ngờ lệch tuyến</h2><p>Thông tin sẽ được gửi đến bộ phận quản trị.</p></div></div>
+ <p class="chu-mo">Chức năng này do hành khách <strong>chủ động báo cáo</strong>, không tự xác định lệch tuyến bằng GPS. Thông tin sẽ xuất hiện trong trung tâm điều hành để kiểm tra.</p>
+ <form asp-action="GuiBaoCaoLechTuyen" method="post" class="bieu-mau">
+  <input type="hidden" name="maVe" value="@ve.MaVe" />
+  <label>Vị trí hiện tại (nếu biết)<input name="viTriThongBao" maxlength="240" placeholder="Ví dụ: vừa đi qua ngã ba ..." /></label>
+  <label>Mô tả tình huống<textarea name="moTa" required minlength="12" maxlength="800" rows="5" placeholder="Xe đang chạy qua đâu, bạn thấy khác lộ trình thông báo như thế nào?"></textarea></label>
+  <button class="nut nut-khan nut-rong" type="submit">Gửi báo cáo khẩn tới quản trị</button>
+ </form>
+ <p class="chu-mo">Nếu cảm thấy không an toàn ngay lúc này, hãy liên hệ nhân viên nhà xe hoặc dịch vụ hỗ trợ khẩn cấp phù hợp; đừng chỉ dựa vào thông báo trên website.</p>
+ <a class="nut nut-phu" asp-action="XemVe" asp-route-id="@ve.MaVe">← Quay lại vé</a>
+</section><aside class="the"><h2>Lộ trình đã công bố</h2><p><strong>@ve.DiemDi → @ve.DiemDen</strong></p>
+ <ol class="lo-trinh-xe">@foreach(var tram in Model.LoTrinhCongBo){<li><strong>@tram.TenTram</strong><small>@tram.DiaChi</small></li>}</ol>
+ <p class="chu-mo">Các điểm dừng do nhà xe công bố. Chưa có giám sát GPS liên tục.</p>
+</aside></div>

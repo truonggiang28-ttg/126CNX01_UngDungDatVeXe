@@ -1,0 +1,71 @@
+@model ChonGheViewModel
+@using System.Globalization
+@{ ViewData["Title"]="Chọn nhiều ghế"; var chuyen=Model.ChuyenXe; }
+<section class="dau-muc">
+  <h1>Chọn ghế trên xe</h1>
+  <p><strong>@chuyen.TenNhaXe</strong> · @chuyen.DiemDi → @chuyen.DiemDen · @chuyen.GioKhoiHanh.ToString("HH:mm · dd/MM/yyyy")</p>
+</section>
+@await Html.PartialAsync("_CacBuoc", 1)
+<div class="luoi-dat-ve">
+ <section class="the">
+  <div class="tieu-de-hang"><h2>Sơ đồ @chuyen.SoGhe ghế</h2><span class="tag">@chuyen.LoaiXe</span></div>
+  <form asp-action="ChonGhe" method="get" class="luoi-loc bo-goi-y"><input type="hidden" name="id" value="@chuyen.MaChuyen" />
+   <label>Chọn theo sở thích
+    <select name="soThich"><option value="">Tất cả ghế</option><option value="ItSayXe" selected="@(Model.SoThich=="ItSayXe")">Ít say xe · ghế đầu</option><option value="CuaSo" selected="@(Model.SoThich=="CuaSo")">Cạnh cửa sổ</option><option value="GheNam" selected="@(Model.SoThich=="GheNam")">Ghế nằm</option></select>
+   </label><button class="nut nut-phu" type="submit">Áp dụng</button>
+  </form>
+  <div class="chu-thich"><span><i class="o-ghe"></i> Còn trống</span><span><i class="o-ghe da-dat"></i> Đã đặt</span><span><i class="o-ghe goi-y"></i> Gợi ý</span><span><i class="o-ghe dang-chon"></i> Đang chọn</span></div>
+  <form asp-action="ChonNhieuGhe" method="post" id="form-chon-ghe">
+   <input type="hidden" name="maChuyen" value="@chuyen.MaChuyen" />
+   <div class="khung-xe"><div class="dau-xe">ĐẦU XE · TÀI XẾ</div><div class="luoi-ghe">
+    @foreach(var ghe in Model.DanhSachGhe)
+    {
+       if(ghe.DaDat){<span class="ghe da-dat" title="Ghế đã đặt">@ghe.MaGhe</span>}
+       else
+       {
+         <label class="nhan-ghe" title="@ghe.ViTri · @ghe.Phia">
+           <input type="checkbox" name="maGhe" value="@ghe.MaGhe" checked="@Model.GheDaChon.Contains(ghe.MaGhe)" class="kiem-ghe" />
+           <span class="ghe @(ghe.DuocGoiY ? "goi-y" : "")">@ghe.MaGhe</span>
+         </label>
+       }
+    }
+   </div><div class="duoi-xe">Lối lên / xuống</div></div>
+   <p class="chu-mo ghi-chu-nho">Chọn tối đa 8 ghế một lần. Giá thay đổi ngay khi bạn chọn thêm hoặc bỏ ghế. Ghế chỉ được xác nhận khi hoàn tất đặt vé.</p>
+   <button id="nut-tiep-ghe" class="nut nut-chinh nut-rong" disabled>Tiếp tục chọn điểm đón →</button>
+  </form>
+  <a class="lien-ket muc-nho hien-thi-inline" asp-action="TimChuyenXe" asp-route-diemDi="@chuyen.DiemDi" asp-route-diemDen="@chuyen.DiemDen" asp-route-ngayDi="@chuyen.GioKhoiHanh.ToString("yyyy-MM-dd")">← Trở lại chọn chuyến khác</a>
+ </section>
+ <aside class="the tom-tat-dat-ve" id="tom-tat-ghe" data-gia="@chuyen.GiaHienThi.ToString(CultureInfo.InvariantCulture)">
+   <span class="nhan">VÉ CỦA BẠN</span><h2>Thông tin đặt vé</h2>
+   @await Html.PartialAsync("_TomTatHanhTrinh", chuyen)
+   <dl>
+    
+    <dt>Biển số</dt><dd>@chuyen.BienSo</dd>
+    
+    <dt>Giá một ghế</dt><dd>@chuyen.GiaHienThi.ToString("N0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")) đ</dd>
+    <dt>Ghế đang chọn</dt><dd id="ghe-dang-chon" aria-live="polite">Chưa chọn</dd>
+    <dt>Số lượng</dt><dd id="so-luong-ghe">0</dd>
+    <dt>Tổng tạm tính</dt><dd class="gia-dam" id="tong-tien-ghe" aria-live="polite">0 đ</dd>
+   </dl>
+   <form asp-action="HuyDatVe" method="post"><button class="nut nut-phu nut-rong">Hủy đặt vé</button></form>
+ </aside>
+</div>
+@section Scripts {
+<script>
+(() => {
+ const khu = document.getElementById('tom-tat-ghe');
+ const gia = Number(khu.dataset.gia);
+ const ds = Array.from(document.querySelectorAll('.kiem-ghe'));
+ const tinh = () => {
+   const daChon = ds.filter(o => o.checked).map(o => o.value);
+   document.getElementById('ghe-dang-chon').textContent = daChon.join(', ') || 'Chưa chọn';
+   document.getElementById('so-luong-ghe').textContent = daChon.length;
+   document.getElementById('tong-tien-ghe').textContent = new Intl.NumberFormat('vi-VN').format(daChon.length * gia) + ' đ';
+   document.getElementById('nut-tiep-ghe').disabled = !(daChon.length >= 1 && daChon.length <= 8);
+   ds.forEach(o => o.disabled = !o.checked && daChon.length >= 8);
+ };
+ ds.forEach(o => o.addEventListener('change', tinh));
+ tinh();
+})();
+</script>
+}

@@ -1,0 +1,15 @@
+@model ThongTinHanhKhachViewModel
+@{ViewData["Title"]="Thông tin hành khách";}
+<section class="dau-muc"><h1>Nhập thông tin liên hệ</h1><p>Thông tin người đại diện đặt @Model.CacGhe.Count ghế.</p></section>
+@await Html.PartialAsync("_CacBuoc", 4)
+<div class="luoi-dat-ve"><section class="the"><div class="dau-the"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "user")</span><div><h2>Người đại diện đặt vé</h2><p>Nhà xe dùng thông tin này để liên hệ về chuyến đi.</p></div></div>
+ <form asp-action="LuuThongTin" method="post" class="bieu-mau">
+  <label>Họ và tên<input name="hoTen" placeholder="Nhập họ tên đầy đủ" maxlength="120" value="@Model.HoTen" required autocomplete="name" /></label>
+  <label>Số điện thoại<input name="soDienThoai" type="tel" maxlength="10" pattern="0[0-9]{9}" placeholder="09xxxxxxxx" value="@Model.SoDienThoai" required autocomplete="tel" /></label>
+  <p class="chu-mo">Thông tin liên hệ này áp dụng cho cả @Model.CacGhe.Count ghế trong cùng một lượt đặt.</p>
+  <button type="submit" class="nut nut-chinh nut-rong">Xem lại & thanh toán →</button>
+ </form><a asp-action="XacNhanDiemTra" class="nut nut-phu muc-nho hien-thi-inline">← Đổi điểm trả</a>
+</section><aside class="the tom-tat-dat-ve"><span class="nhan">VÉ CỦA BẠN</span><h2>Thông tin đặt chỗ</h2>
+@await Html.PartialAsync("_TomTatHanhTrinh", Model.ChuyenXe)
+<dl><dt>Ghế</dt><dd>@string.Join(", ",Model.CacGhe)</dd><dt>Thành tiền</dt><dd class="gia-dam">@Model.TongTien.ToString("N0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")) đ</dd></dl>
+<form asp-action="HuyDatVe" method="post"><button class="nut nut-phu nut-rong">Hủy đặt vé</button></form></aside></div>

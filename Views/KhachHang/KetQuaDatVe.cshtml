@@ -1,0 +1,17 @@
+@model KetQuaDatVeViewModel
+@{ViewData["Title"]="Đặt vé thành công";var veDau=Model.DanhSachVe.First();}
+<section class="thanh-cong"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "check")</span><div><span class="nhan">HẸN BẠN TRÊN HÀNH TRÌNH</span><h1>Đã đặt thành công @Model.DanhSachVe.Count ghế</h1><p>Mã nhóm: <strong>@veDau.MaNhomDatCho</strong> · @veDau.TenNhaXe</p></div></section><div class="the"><h2>Thông tin đặt chỗ</h2><dl class="chi-tiet-ve">
+ <dt>Tuyến</dt><dd>@veDau.DiemDi → @veDau.DiemDen</dd>
+ <dt>Biển số</dt><dd>@veDau.BienSo</dd>
+ <dt>Khởi hành</dt><dd>@veDau.GioKhoiHanh.ToString("dd/MM/yyyy HH:mm")</dd>
+ <dt>Giờ đến dự kiến</dt><dd>@(veDau.GioDenDuKien?.ToString("dd/MM/yyyy HH:mm") ?? "Chưa cập nhật")</dd>
+ <dt>Ghế</dt><dd>@string.Join(", ",Model.DanhSachVe.Select(ve=>ve.MaGhe))</dd>
+ <dt>Điểm đón</dt><dd>@veDau.TenTramDon · @veDau.DiaChiDon</dd>
+ <dt>Điểm trả</dt><dd>@veDau.TenTramTra · @veDau.DiaChiTra</dd>
+ <dt>Tổng tiền</dt><dd class="gia-dam">@Model.TongTien.ToString("N0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")) đ</dd>
+ <dt>Thanh toán</dt><dd>@(veDau.TrangThaiThanhToan switch { "DaThanhToan" => "Đã thanh toán", "DaHuy" => "Đã hủy", _ => "Chờ thanh toán tại quầy" })</dd>
+ </dl><p class="chu-mo">Mỗi ghế có một mã vé riêng, cùng chung mã nhóm đặt chỗ.</p>
+ <div class="nhom-nut">
+ @foreach(var ve in Model.DanhSachVe){<a class="nut nut-phu" asp-action="XemVe" asp-route-id="@ve.MaVe">Xem vé @ve.MaGhe</a>}
+ <a class="nut nut-chinh" asp-action="VeCuaToi">Lịch sử đặt vé</a></div>
+</div>

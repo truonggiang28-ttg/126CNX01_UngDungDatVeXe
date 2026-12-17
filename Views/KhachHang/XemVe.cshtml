@@ -1,0 +1,5 @@
+@model string
+@{ ViewData["Title"]="Vé điện tử"; }
+<section class="dau-muc"><span class="nhan">ĐẶT CHỖ THÀNH CÔNG</span><h1>Vé điện tử của bạn</h1><p>Giữ mã đặt chỗ để xuất trình khi lên xe. Bạn có thể in vé hoặc lưu bản PDF.</p></section>
+@Html.Raw(Model)
+<div class="nhom-nut muc-nho"><a class="nut nut-chinh" asp-action="InVe" asp-route-id="@ViewBag.MaVe" target="_blank" rel="noopener">In vé / Lưu PDF</a><a class="nut nut-phu" asp-action="VeCuaToi">Xem lịch sử vé</a><a class="nut nut-khan" asp-action="BaoCaoLechTuyen" asp-route-maVe="@ViewBag.MaVe">Báo cáo khẩn cấp / lệch tuyến</a><a class="nut nut-phu" asp-action="TrangChu">Trang chủ</a></div>
