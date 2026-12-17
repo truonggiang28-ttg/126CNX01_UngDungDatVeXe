@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DanhSachVeXe ngayXuat="10/12/2026 10:11:43" nguon="SQLServer:DGVeRe">
+  <VeXe>
+    <MaVe>3</MaVe>
+    <MaDatCho>DGV-57B0DB1B57C1-01</MaDatCho>
+    <MaNhomDatCho>DGV-57B0DB1B57C1</MaNhomDatCho>
+    <HoTenHanhKhach>á</HoTenHanhKhach>
+    <SoDienThoai>0938217362</SoDienThoai>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <GioKhoiHanh>18/11/2026 07:00</GioKhoiHanh>
+    <MaGhe>A01</MaGhe>
+    <TenTramDon>Bến xe Đà Nẵng</TenTramDon>
+    <TenTramTra>Điểm trả trung tâm Huế</TenTramTra>
+    <SoTien>142500</SoTien>
+    <TrangThaiThanhToan>DaThanhToan</TrangThaiThanhToan>
+    <ThoiGianDat>17/11/2026 22:33</ThoiGianDat>
+  </VeXe>
+  <VeXe>
+    <MaVe>4</MaVe>
+    <MaDatCho>DGV-57B0DB1B57C1-02</MaDatCho>
+    <MaNhomDatCho>DGV-57B0DB1B57C1</MaNhomDatCho>
+    <HoTenHanhKhach>á</HoTenHanhKhach>
+    <SoDienThoai>0938217362</SoDienThoai>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <GioKhoiHanh>18/11/2026 07:00</GioKhoiHanh>
+    <MaGhe>A06</MaGhe>
+    <TenTramDon>Bến xe Đà Nẵng</TenTramDon>
+    <TenTramTra>Điểm trả trung tâm Huế</TenTramTra>
+    <SoTien>142500</SoTien>
+    <TrangThaiThanhToan>DaThanhToan</TrangThaiThanhToan>
+    <ThoiGianDat>17/11/2026 22:33</ThoiGianDat>
+  </VeXe>
+  <VeXe>
+    <MaVe>1</MaVe>
+    <MaDatCho>DGV-MAU00001</MaDatCho>
+    <MaNhomDatCho>DGV-MAU00001</MaNhomDatCho>
+    <HoTenHanhKhach>Khách hàng mẫu</HoTenHanhKhach>
+    <SoDienThoai>0900000000</SoDienThoai>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <GioKhoiHanh>16/11/2026 07:00</GioKhoiHanh>
+    <MaGhe>A01</MaGhe>
+    <TenTramDon>Bến xe Huế</TenTramDon>
+    <TenTramTra>Điểm trả trung tâm Đà Nẵng</TenTramTra>
+    <SoTien>150000</SoTien>
+    <TrangThaiThanhToan>DaThanhToan</TrangThaiThanhToan>
+    <ThoiGianDat>15/11/2026 23:43</ThoiGianDat>
+  </VeXe>
+  <VeXe>
+    <MaVe>2</MaVe>
+    <MaDatCho>DGV-MAU00002</MaDatCho>
+    <MaNhomDatCho>DGV-MAU00002</MaNhomDatCho>
+    <HoTenHanhKhach>Khách hàng mẫu</HoTenHanhKhach>
+    <SoDienThoai>0900000000</SoDienThoai>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <GioKhoiHanh>16/11/2026 07:00</GioKhoiHanh>
+    <MaGhe>A02</MaGhe>
+    <TenTramDon>Bến xe Huế</TenTramDon>
+    <TenTramTra>Điểm trả trung tâm Đà Nẵng</TenTramTra>
+    <SoTien>150000</SoTien>
+    <TrangThaiThanhToan>ChoThanhToan</TrangThaiThanhToan>
+    <ThoiGianDat>15/11/2026 23:43</ThoiGianDat>
+  </VeXe>
+</DanhSachVeXe>

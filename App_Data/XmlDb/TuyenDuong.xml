@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DanhSachTuyenDuong ngayXuat="10/12/2026 10:11:43" nguon="SQLServer:DGVeRe">
+  <TuyenDuong>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <QuangDuongKm>390</QuangDuongKm>
+  </TuyenDuong>
+  <TuyenDuong>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <QuangDuongKm>32</QuangDuongKm>
+  </TuyenDuong>
+  <TuyenDuong>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <QuangDuongKm>100</QuangDuongKm>
+  </TuyenDuong>
+  <TuyenDuong>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <QuangDuongKm>135</QuangDuongKm>
+  </TuyenDuong>
+  <TuyenDuong>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <QuangDuongKm>390</QuangDuongKm>
+  </TuyenDuong>
+  <TuyenDuong>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <QuangDuongKm>32</QuangDuongKm>
+  </TuyenDuong>
+  <TuyenDuong>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <QuangDuongKm>100</QuangDuongKm>
+  </TuyenDuong>
+  <TuyenDuong>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <QuangDuongKm>67</QuangDuongKm>
+  </TuyenDuong>
+</DanhSachTuyenDuong>

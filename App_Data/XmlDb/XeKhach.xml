@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DanhSachXeKhach ngayXuat="10/12/2026 10:11:43" nguon="SQLServer:DGVeRe">
+  <XeKhach>
+    <MaXe>4</MaXe>
+    <MaNhaXe>4</MaNhaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+  </XeKhach>
+  <XeKhach>
+    <MaXe>3</MaXe>
+    <MaNhaXe>3</MaNhaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+  </XeKhach>
+  <XeKhach>
+    <MaXe>2</MaXe>
+    <MaNhaXe>2</MaNhaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+  </XeKhach>
+  <XeKhach>
+    <MaXe>1</MaXe>
+    <MaNhaXe>1</MaNhaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+  </XeKhach>
+</DanhSachXeKhach>

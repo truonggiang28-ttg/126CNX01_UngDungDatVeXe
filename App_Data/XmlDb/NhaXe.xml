@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DanhSachNhaXe ngayXuat="10/12/2026 10:11:43" nguon="SQLServer:DGVeRe">
+  <NhaXe>
+    <MaNhaXe>2</MaNhaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <SoDienThoai>0900000002</SoDienThoai>
+    <MoTa>Nhà xe minh họa · phục vụ tuyến miền Trung</MoTa>
+    <DangHopTac>true</DangHopTac>
+  </NhaXe>
+  <NhaXe>
+    <MaNhaXe>1</MaNhaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <SoDienThoai>0900000001</SoDienThoai>
+    <MoTa>Nhà xe minh họa · ghế ngồi chất lượng cao</MoTa>
+    <DangHopTac>true</DangHopTac>
+  </NhaXe>
+  <NhaXe>
+    <MaNhaXe>3</MaNhaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <SoDienThoai>0900000003</SoDienThoai>
+    <MoTa>Nhà xe minh họa · ghế nằm và ghế ngồi</MoTa>
+    <DangHopTac>true</DangHopTac>
+  </NhaXe>
+  <NhaXe>
+    <MaNhaXe>4</MaNhaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <SoDienThoai>0900000004</SoDienThoai>
+    <MoTa>Nhà xe minh họa · nhiều khung giờ</MoTa>
+    <DangHopTac>true</DangHopTac>
+  </NhaXe>
+</DanhSachNhaXe>

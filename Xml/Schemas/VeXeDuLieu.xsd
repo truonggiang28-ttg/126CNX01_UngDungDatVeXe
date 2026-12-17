@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="ChuoiKhongRong">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="1"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="TienKhongAm">
+    <xs:restriction base="xs:decimal">
+      <xs:minInclusive value="0"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="TrangThaiVe">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="ChoThanhToan"/>
+      <xs:enumeration value="DaThanhToan"/>
+      <xs:enumeration value="DaHuy"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="DanhSachVeXe">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="VeXe" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaVe" type="xs:nonNegativeInteger"/>
+              <xs:element name="MaDatCho" type="ChuoiKhongRong"/>
+              <xs:element name="MaNhomDatCho" type="xs:string"/>
+              <xs:element name="HoTenHanhKhach" type="ChuoiKhongRong"/>
+              <xs:element name="SoDienThoai" type="xs:string"/>
+              <xs:element name="DiemDi" type="ChuoiKhongRong"/>
+              <xs:element name="DiemDen" type="ChuoiKhongRong"/>
+              <xs:element name="TenNhaXe" type="ChuoiKhongRong"/>
+              <xs:element name="BienSo" type="xs:string"/>
+              <xs:element name="GioKhoiHanh" type="ChuoiKhongRong"/>
+              <xs:element name="MaGhe" type="ChuoiKhongRong"/>
+              <xs:element name="TenTramDon" type="xs:string"/>
+              <xs:element name="TenTramTra" type="xs:string"/>
+              <xs:element name="SoTien" type="TienKhongAm"/>
+              <xs:element name="TrangThaiThanhToan" type="TrangThaiVe"/>
+              <xs:element name="ThoiGianDat" type="ChuoiKhongRong"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="ngayXuat" type="xs:string" use="required"/>
+      <xs:attribute name="nguon" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

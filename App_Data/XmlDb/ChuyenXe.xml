@@ -1,0 +1,1863 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DanhSachChuyenXe ngayXuat="10/12/2026 10:11:43" nguon="SQLServer:DGVeRe">
+  <ChuyenXe>
+    <MaChuyen>121</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>17/12/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>17/12/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>120</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>17/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>17/12/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>124</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>17/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>17/12/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>123</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>17/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>17/12/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>119</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>17/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>17/12/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>122</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>17/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>17/12/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>117</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>17/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>17/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>118</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>17/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>17/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>113</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>16/12/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>16/12/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>112</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>16/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>16/12/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>116</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>16/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>16/12/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>115</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>16/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>16/12/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>111</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>16/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>16/12/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>114</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>16/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>16/12/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>109</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>16/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>16/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>110</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>16/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>16/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>105</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>15/12/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>15/12/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>104</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>15/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>15/12/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>108</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>15/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>15/12/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>107</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>15/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>15/12/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>103</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>15/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>15/12/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>106</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>15/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>15/12/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>101</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>15/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>15/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>102</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>15/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>15/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>97</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>14/12/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>14/12/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>96</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>14/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>14/12/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>100</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>14/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>14/12/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>99</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>14/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>14/12/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>95</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>14/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>14/12/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>98</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>14/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>14/12/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>93</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>14/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>14/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>94</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>14/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>14/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>89</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>13/12/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>13/12/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>88</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>13/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>13/12/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>92</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>13/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>13/12/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>91</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>13/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>13/12/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>87</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>13/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>13/12/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>90</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>13/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>13/12/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>85</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>13/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>13/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>86</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>13/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>13/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>81</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>12/12/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>12/12/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>80</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>12/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>12/12/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>84</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>12/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>12/12/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>83</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>12/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>12/12/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>79</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>12/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>12/12/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>82</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>12/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>12/12/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>77</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>12/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>12/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>78</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>12/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>12/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>73</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>11/12/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>11/12/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>72</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>11/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>11/12/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>76</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>11/12/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>11/12/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>75</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>11/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>11/12/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>71</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>11/12/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>11/12/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>74</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>11/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>11/12/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>69</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>11/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>11/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>70</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>11/12/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>11/12/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>65</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>24/11/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>24/11/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>64</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>24/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>24/11/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>68</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>24/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>24/11/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>67</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>24/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>24/11/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>63</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>24/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>24/11/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>66</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>24/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>24/11/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>61</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>24/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>24/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>62</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>24/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>24/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>57</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>23/11/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>23/11/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>56</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>23/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>23/11/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>60</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>23/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>23/11/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>59</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>23/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>23/11/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>55</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>23/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>23/11/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>58</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>23/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>23/11/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>53</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>23/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>23/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>54</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>23/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>23/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>41</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>22/11/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>22/11/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>40</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>22/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>22/11/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>52</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>22/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>22/11/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>51</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>22/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>22/11/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>39</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>22/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>22/11/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>37</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>22/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>22/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>38</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>22/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>22/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>42</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>22/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>22/11/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>35</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>21/11/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>21/11/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>34</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>21/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>21/11/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>50</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>21/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>21/11/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>33</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>21/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>21/11/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>49</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>21/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>21/11/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>36</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>21/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>21/11/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>31</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>21/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>21/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>32</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>21/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>21/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>29</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>20/11/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>20/11/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>28</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>20/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>20/11/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>48</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>20/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>20/11/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>47</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>20/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>20/11/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>27</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>20/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>20/11/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>25</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>20/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>20/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>26</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>20/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>20/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>30</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>20/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>20/11/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>23</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>19/11/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>19/11/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>22</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>19/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>19/11/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>46</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>19/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>19/11/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>45</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>19/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>19/11/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>21</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>19/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>19/11/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>24</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>19/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>19/11/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>19</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>19/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>19/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>20</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>19/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>19/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>17</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>18/11/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>18/11/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>16</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>18/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>18/11/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>44</MaChuyen>
+    <MaTuyen>8</MaTuyen>
+    <DiemDi>Hà Tĩnh</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>18/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>18/11/2026 21:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>43</MaChuyen>
+    <MaTuyen>7</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hà Tĩnh</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>18/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>18/11/2026 18:40</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>15</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>18/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>18/11/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>13</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>18/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>18/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>14</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>18/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>18/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>18</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>18/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>18/11/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>11</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>17/11/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>17/11/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>10</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>17/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>17/11/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>9</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>17/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>17/11/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>12</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>17/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>17/11/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>7</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>17/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>17/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>8</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>17/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>17/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>5</MaChuyen>
+    <MaTuyen>5</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Quảng Ngãi</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>16/11/2026 16:00</GioKhoiHanh>
+    <GioDenDuKien>16/11/2026 19:00</GioDenDuKien>
+    <GiaCoBan>210000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>4</MaChuyen>
+    <MaTuyen>4</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Quảng Trị</DiemDen>
+    <MaXe>1</MaXe>
+    <TenNhaXe>DG Express</TenNhaXe>
+    <BienSo>43B-101.01</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>16/11/2026 13:00</GioKhoiHanh>
+    <GioDenDuKien>16/11/2026 14:30</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>3</MaChuyen>
+    <MaTuyen>3</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Hội An</DiemDen>
+    <MaXe>2</MaXe>
+    <TenNhaXe>Bình Minh Bus</TenNhaXe>
+    <BienSo>75B-202.02</BienSo>
+    <LoaiXe>Ghế ngồi 8 chỗ</LoaiXe>
+    <SoGhe>8</SoGhe>
+    <GioKhoiHanh>16/11/2026 10:00</GioKhoiHanh>
+    <GioDenDuKien>16/11/2026 11:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>1</MaChuyen>
+    <MaTuyen>1</MaTuyen>
+    <DiemDi>Đà Nẵng</DiemDi>
+    <DiemDen>Huế</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>16/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>16/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>2</MaChuyen>
+    <MaTuyen>2</MaTuyen>
+    <DiemDi>Huế</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>3</MaXe>
+    <TenNhaXe>Hải Vân Travel</TenNhaXe>
+    <BienSo>43B-303.03</BienSo>
+    <LoaiXe>Ghế nằm 16 chỗ</LoaiXe>
+    <SoGhe>16</SoGhe>
+    <GioKhoiHanh>16/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>16/11/2026 09:14</GioDenDuKien>
+    <GiaCoBan>150000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+  <ChuyenXe>
+    <MaChuyen>6</MaChuyen>
+    <MaTuyen>6</MaTuyen>
+    <DiemDi>Hội An</DiemDi>
+    <DiemDen>Đà Nẵng</DiemDen>
+    <MaXe>4</MaXe>
+    <TenNhaXe>Phương Nam Coach</TenNhaXe>
+    <BienSo>74B-404.04</BienSo>
+    <LoaiXe>Ghế ngồi 12 chỗ</LoaiXe>
+    <SoGhe>12</SoGhe>
+    <GioKhoiHanh>16/11/2026 07:00</GioKhoiHanh>
+    <GioDenDuKien>16/11/2026 08:00</GioDenDuKien>
+    <GiaCoBan>90000</GiaCoBan>
+    <TrangThai>MoBan</TrangThai>
+  </ChuyenXe>
+</DanhSachChuyenXe>
