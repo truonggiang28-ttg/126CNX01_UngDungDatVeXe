@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BangQuyTacGiaVe phienBan="1">
+  <!-- Dieu chinh gia theo thu tu; phanTram duong la tang, am la giam. -->
+  <QuyTac ma="TET" loai="NgayLe" ngay="01-01" phanTram="20"/>
+  <QuyTac ma="LE304" loai="NgayLe" ngay="04-30" phanTram="20"/>
+  <QuyTac ma="LE29" loai="NgayLe" ngay="09-02" phanTram="20"/>
+  <QuyTac ma="DAT_SOM" loai="DatSom" soNgayToiThieu="30" phanTram="-10"/>
+  <QuyTac ma="GIO_CHOT" loai="GioChot" soGioToiDa="24" phanTram="-5"/>
+</BangQuyTacGiaVe>

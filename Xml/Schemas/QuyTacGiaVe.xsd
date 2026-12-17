@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="BangQuyTacGiaVe">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="QuyTac" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:attribute name="ma" type="xs:string" use="required"/>
+            <xs:attribute name="loai" use="required">
+              <xs:simpleType><xs:restriction base="xs:string">
+                <xs:enumeration value="NgayLe"/><xs:enumeration value="DatSom"/><xs:enumeration value="GioChot"/>
+              </xs:restriction></xs:simpleType>
+            </xs:attribute>
+            <xs:attribute name="ngay" type="xs:string"/>
+            <xs:attribute name="soNgayToiThieu" type="xs:nonNegativeInteger"/>
+            <xs:attribute name="soGioToiDa" type="xs:nonNegativeInteger"/>
+            <xs:attribute name="phanTram" type="xs:decimal" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="phienBan" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

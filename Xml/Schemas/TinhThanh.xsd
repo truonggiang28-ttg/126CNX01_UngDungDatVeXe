@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+ <xs:element name="DanhSachTinhThanh">
+  <xs:complexType><xs:sequence>
+   <xs:element name="TinhThanh" minOccurs="1" maxOccurs="unbounded">
+    <xs:complexType><xs:attribute name="ma" type="xs:string" use="required"/>
+    <xs:attribute name="ten" type="xs:string" use="required"/></xs:complexType>
+   </xs:element>
+  </xs:sequence><xs:attribute name="phienBan" type="xs:string" use="required"/></xs:complexType>
+ </xs:element>
+</xs:schema>

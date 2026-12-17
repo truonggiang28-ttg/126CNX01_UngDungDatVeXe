@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DanhSachSoDoGhe phienBan="1">
+  <LoaiXe soGhe="8">
+    <Ghe ma="A01" viTri="Dau" phia="CuaSo" gheNam="false" />
+    <Ghe ma="A02" viTri="Dau" phia="LoiDi" gheNam="false" />
+    <Ghe ma="A03" viTri="Dau" phia="LoiDi" gheNam="false" />
+    <Ghe ma="A04" viTri="Dau" phia="CuaSo" gheNam="false" />
+    <Ghe ma="A05" viTri="Cuoi" phia="CuaSo" gheNam="false" />
+    <Ghe ma="A06" viTri="Cuoi" phia="LoiDi" gheNam="false" />
+    <Ghe ma="A07" viTri="Cuoi" phia="LoiDi" gheNam="false" />
+    <Ghe ma="A08" viTri="Cuoi" phia="CuaSo" gheNam="false" />
+  </LoaiXe>
+  <LoaiXe soGhe="12">
+    <Ghe ma="A01" viTri="Dau" phia="CuaSo" gheNam="false" />
+    <Ghe ma="A02" viTri="Dau" phia="LoiDi" gheNam="false" />
+    <Ghe ma="A03" viTri="Dau" phia="LoiDi" gheNam="false" />
+    <Ghe ma="A04" viTri="Dau" phia="CuaSo" gheNam="false" />
+    <Ghe ma="A05" viTri="Giua" phia="CuaSo" gheNam="false" />
+    <Ghe ma="A06" viTri="Giua" phia="LoiDi" gheNam="false" />
+    <Ghe ma="A07" viTri="Giua" phia="LoiDi" gheNam="false" />
+    <Ghe ma="A08" viTri="Giua" phia="CuaSo" gheNam="false" />
+    <Ghe ma="A09" viTri="Cuoi" phia="CuaSo" gheNam="false" />
+    <Ghe ma="A10" viTri="Cuoi" phia="LoiDi" gheNam="false" />
+    <Ghe ma="A11" viTri="Cuoi" phia="LoiDi" gheNam="false" />
+    <Ghe ma="A12" viTri="Cuoi" phia="CuaSo" gheNam="false" />
+  </LoaiXe>
+  <LoaiXe soGhe="16">
+    <Ghe ma="A01" viTri="Dau" phia="CuaSo" gheNam="true" />
+    <Ghe ma="A02" viTri="Dau" phia="LoiDi" gheNam="true" />
+    <Ghe ma="A03" viTri="Dau" phia="LoiDi" gheNam="true" />
+    <Ghe ma="A04" viTri="Dau" phia="CuaSo" gheNam="true" />
+    <Ghe ma="A05" viTri="Giua" phia="CuaSo" gheNam="true" />
+    <Ghe ma="A06" viTri="Giua" phia="LoiDi" gheNam="true" />
+    <Ghe ma="A07" viTri="Giua" phia="LoiDi" gheNam="true" />
+    <Ghe ma="A08" viTri="Giua" phia="CuaSo" gheNam="true" />
+    <Ghe ma="A09" viTri="Giua" phia="CuaSo" gheNam="true" />
+    <Ghe ma="A10" viTri="Giua" phia="LoiDi" gheNam="true" />
+    <Ghe ma="A11" viTri="Giua" phia="LoiDi" gheNam="true" />
+    <Ghe ma="A12" viTri="Giua" phia="CuaSo" gheNam="true" />
+    <Ghe ma="A13" viTri="Cuoi" phia="CuaSo" gheNam="true" />
+    <Ghe ma="A14" viTri="Cuoi" phia="LoiDi" gheNam="true" />
+    <Ghe ma="A15" viTri="Cuoi" phia="LoiDi" gheNam="true" />
+    <Ghe ma="A16" viTri="Cuoi" phia="CuaSo" gheNam="true" />
+  </LoaiXe>
+</DanhSachSoDoGhe>

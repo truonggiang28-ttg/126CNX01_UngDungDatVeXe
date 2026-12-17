@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="DanhSachSoDoGhe">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="LoaiXe" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Ghe" minOccurs="1" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:attribute name="ma" type="xs:string" use="required"/>
+                  <xs:attribute name="viTri" type="xs:string" use="required"/>
+                  <xs:attribute name="phia" type="xs:string" use="required"/>
+                  <xs:attribute name="gheNam" type="xs:boolean" use="required"/>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="soGhe" type="xs:positiveInteger" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="phienBan" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
