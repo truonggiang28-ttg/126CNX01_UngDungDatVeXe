@@ -1,0 +1,14 @@
+@model DangKyViewModel
+@{ ViewData["Title"]="Đăng ký"; }
+<section class="bo-cuc-tai-khoan">
+<aside class="loi-chao-tai-khoan"><span class="nhan">ĐỒNG HÀNH CÙNG DGVeRe</span><h2>Một tài khoản.<br />Nhiều hành trình mới.</h2><p>Chọn chỗ ngồi yêu thích, quản lý vé và sẵn sàng cho chuyến đi tiếp theo.</p>@await Html.PartialAsync("_MinhHoaHanhTrinh")</aside>
+<div class="khung-tai-khoan"><span class="nhan">BẮT ĐẦU CÙNG DGVeRe</span><h1>Tạo tài khoản</h1>
+<form asp-action="DangKy" method="post" class="bieu-mau">
+  <div asp-validation-summary="ModelOnly" class="loi-form"></div>
+  <label>Họ và tên<input asp-for="HoTen" autocomplete="name" placeholder="Nhập họ tên của bạn" maxlength="130" required /><span asp-validation-for="HoTen" class="loi-form"></span></label>
+  <label>Email<input asp-for="Email" type="email" autocomplete="email" required /><span asp-validation-for="Email" class="loi-form"></span></label>
+  <label>Mật khẩu (từ 6 ký tự)<input asp-for="MatKhau" type="password" autocomplete="new-password" required minlength="6" /><span asp-validation-for="MatKhau" class="loi-form"></span></label>
+  <button class="nut nut-chinh nut-rong" type="submit">Tạo tài khoản</button>
+</form><p class="chu-mo">Đã có tài khoản? <a class="lien-ket" asp-action="DangNhap">Đăng nhập</a></p></div>
+
+</section>
