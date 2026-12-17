@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DanhSachTinhThanh phienBan="2025-07">
+  <TinhThanh ma="01" ten="Hà Nội" />
+  <TinhThanh ma="02" ten="Cao Bằng" />
+  <TinhThanh ma="03" ten="Tuyên Quang" />
+  <TinhThanh ma="04" ten="Điện Biên" />
+  <TinhThanh ma="05" ten="Lai Châu" />
+  <TinhThanh ma="06" ten="Sơn La" />
+  <TinhThanh ma="07" ten="Lào Cai" />
+  <TinhThanh ma="08" ten="Thái Nguyên" />
+  <TinhThanh ma="09" ten="Lạng Sơn" />
+  <TinhThanh ma="10" ten="Quảng Ninh" />
+  <TinhThanh ma="11" ten="Bắc Ninh" />
+  <TinhThanh ma="12" ten="Phú Thọ" />
+  <TinhThanh ma="13" ten="Hải Phòng" />
+  <TinhThanh ma="14" ten="Hưng Yên" />
+  <TinhThanh ma="15" ten="Ninh Bình" />
+  <TinhThanh ma="16" ten="Thanh Hóa" />
+  <TinhThanh ma="17" ten="Nghệ An" />
+  <TinhThanh ma="18" ten="Hà Tĩnh" />
+  <TinhThanh ma="19" ten="Quảng Trị" />
+  <TinhThanh ma="20" ten="Huế" />
+  <TinhThanh ma="21" ten="Đà Nẵng" />
+  <TinhThanh ma="22" ten="Quảng Ngãi" />
+  <TinhThanh ma="23" ten="Gia Lai" />
+  <TinhThanh ma="24" ten="Khánh Hòa" />
+  <TinhThanh ma="25" ten="Đắk Lắk" />
+  <TinhThanh ma="26" ten="Lâm Đồng" />
+  <TinhThanh ma="27" ten="Đồng Nai" />
+  <TinhThanh ma="28" ten="Tây Ninh" />
+  <TinhThanh ma="29" ten="TP. Hồ Chí Minh" />
+  <TinhThanh ma="30" ten="Cần Thơ" />
+  <TinhThanh ma="31" ten="Vĩnh Long" />
+  <TinhThanh ma="32" ten="Đồng Tháp" />
+  <TinhThanh ma="33" ten="Cà Mau" />
+  <TinhThanh ma="34" ten="An Giang" />
+</DanhSachTinhThanh>

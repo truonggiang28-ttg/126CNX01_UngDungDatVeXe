@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="ChuoiKhongRong">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="1"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="TrangThaiThanhToanVe">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="ChoThanhToan"/>
+      <xs:enumeration value="DaThanhToan"/>
+      <xs:enumeration value="DaHuy"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="ThongTinVe">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="MaDatCho" type="ChuoiKhongRong"/>
+        <xs:element name="HoTen" type="ChuoiKhongRong"/>
+        <xs:element name="SoDienThoai" type="xs:string"/>
+        <xs:element name="DiemDi" type="ChuoiKhongRong"/>
+        <xs:element name="DiemDen" type="ChuoiKhongRong"/>
+        <xs:element name="NhaXe" type="ChuoiKhongRong"/>
+        <xs:element name="BienSo" type="xs:string"/>
+        <xs:element name="MaNhomDatCho" type="xs:string"/>
+        <xs:element name="GioKhoiHanh" type="ChuoiKhongRong"/>
+        <xs:element name="GioDenDuKien" type="xs:string"/>
+        <xs:element name="Ghe" type="ChuoiKhongRong"/>
+        <xs:element name="DiemDon" type="xs:string"/>
+        <xs:element name="DiaChiDon" type="xs:string"/>
+        <xs:element name="DiemTra" type="xs:string"/>
+        <xs:element name="DiaChiTra" type="xs:string"/>
+        <xs:element name="GhiChu" type="xs:string"/>
+        <xs:element name="SoTien" type="ChuoiKhongRong"/>
+        <xs:element name="TrangThai" type="TrangThaiThanhToanVe"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
