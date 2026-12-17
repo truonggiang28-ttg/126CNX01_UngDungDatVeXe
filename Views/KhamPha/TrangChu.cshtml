@@ -1,0 +1,40 @@
+@{ ViewData["Title"]="Khám phá & tìm kiếm"; }
+<section class="dau-muc"><span class="nhan">MỞ RA NHỮNG ĐIỂM ĐẾN MỚI</span><h1>Khám phá những nơi đáng đến</h1><p>Tìm nhà xe, địa điểm du lịch và bài báo. Kết quả dẫn tới nguồn gốc, không phải dữ liệu đặt vé của DGVeRe.</p></section>
+<div class="dau-kham-pha"><span class="nhan">BẠN ĐANG TÒ MÒ VỀ ĐÂU?</span><label class="nhan-nhap">Từ khóa tìm kiếm<input id="tuKhoa" autocomplete="off" placeholder="Tìm địa điểm, nhà xe, cảm hứng du lịch..." /></label>
+<p class="chu-mo">Kết quả từ Wikipedia và Google News · Nhập ít nhất 2 ký tự</p><div class="tu-khoa-goi-y"><span>Thử khám phá:</span><button type="button" data-tu-khoa="Du lịch Huế">Cố đô Huế</button><button type="button" data-tu-khoa="Du lịch Đà Nẵng">Đà Nẵng</button><button type="button" data-tu-khoa="Ẩm thực miền Trung">Ẩm thực miền Trung</button></div></div>
+<div id="trangThai" class="chu-mo muc-nho" role="status">Nhập từ khóa để bắt đầu.</div>
+<div id="ketQua" class="luoi-the luoi-2" aria-live="polite"></div>
+@section Scripts {
+<script>
+const oNhap=document.getElementById('tuKhoa');
+const ketQua=document.getElementById('ketQua');
+const trangThai=document.getElementById('trangThai');
+let henGio,boHuy;
+document.querySelectorAll('[data-tu-khoa]').forEach(nut => nut.addEventListener('click', () => { oNhap.value = nut.dataset.tuKhoa; oNhap.dispatchEvent(new Event('input')); oNhap.focus(); }));
+oNhap.addEventListener('input',()=>{
+  clearTimeout(henGio); if(boHuy)boHuy.abort(); ketQua.replaceChildren();
+  const tuKhoa=oNhap.value.trim();
+  if(tuKhoa.length<2){trangThai.textContent='Nhập ít nhất 2 ký tự.';return;}
+  trangThai.textContent='Đang tra cứu...';
+  henGio=setTimeout(async()=>{
+    boHuy=new AbortController();
+    try{
+      const phanHoi=await fetch('@Url.Action("TimKiem","KhamPha")?tuKhoa='+encodeURIComponent(tuKhoa),{signal:boHuy.signal});
+      if(!phanHoi.ok)throw Error('Không nhận được kết quả');
+      const danhSach=await phanHoi.json();
+      trangThai.textContent=danhSach.length+' kết quả từ nguồn bên ngoài';
+      for(const bai of danhSach){
+        const the=document.createElement('article');the.className='the ket-qua-web';
+        const nguon=document.createElement('span');nguon.className='nhan';nguon.textContent=bai.nguon;
+        const tieuDe=document.createElement('h3');const lienKet=document.createElement('a');
+        lienKet.textContent=bai.tieuDe;lienKet.href=bai.duongDan;
+        lienKet.target='_blank';lienKet.rel='noopener noreferrer';
+        tieuDe.append(lienKet); const moTa=document.createElement('p');moTa.className='chu-mo';moTa.textContent=bai.moTa;
+        the.append(nguon,tieuDe,moTa);ketQua.append(the);
+      }
+      if(!danhSach.length)trangThai.textContent='Chưa có kết quả hoặc các nguồn đang tạm thời không phản hồi.';
+    }catch(loi){if(loi.name!=='AbortError')trangThai.textContent='Không thể truy cập nguồn tìm kiếm lúc này.';}
+  },450);
+});
+</script>
+}
