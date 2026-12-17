@@ -1,0 +1,75 @@
+@{
+    var boDieuKhien = ViewContext.RouteData.Values["controller"]?.ToString() ?? "";
+    var hanhDong = ViewContext.RouteData.Values["action"]?.ToString() ?? "";
+    var laQuanTri = boDieuKhien is "QuanTri" or "TrungTamXml";
+    var laTrangChu = boDieuKhien == "KhachHang" && hanhDong == "TrangChu";
+    var laDatVe = boDieuKhien == "KhachHang" && new[] { "TimChuyenXe", "ChonGhe", "XacNhanDiemDon", "XacNhanDiemTra", "ThongTinHanhKhach", "ThanhToan" }.Contains(hanhDong);
+    var laVe = boDieuKhien == "KhachHang" && new[] { "VeCuaToi", "XemVe", "KetQuaDatVe", "BaoCaoLechTuyen" }.Contains(hanhDong);
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102659" />
+    <title>@ViewData["Title"] · DGVeRe</title>
+    <link rel="icon" href="~/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="~/css/giaodien.css" asp-append-version="true" />
+    <script src="~/js/giaodien.js" asp-append-version="true" defer></script>
+</head>
+<body>
+    <a class="bo-qua" href="#noi-dung-chinh">Chuyển đến nội dung</a>
+    <header class="thanh-dieu-huong">
+        <div class="khung dau-trang">
+            <a class="thuong-hieu" asp-controller="KhachHang" asp-action="TrangChu" aria-label="DGVeRe — Trang chủ"><span class="logo">DG</span><span>DGVeRe</span></a>
+            <button class="nut-menu" id="nut-menu" type="button" aria-label="Mở điều hướng" aria-controls="menu-chinh" aria-expanded="false">@await Html.PartialAsync("_BieuTuong", "menu")</button>
+            <nav class="menu-chinh" id="menu-chinh" aria-label="Điều hướng chính">
+                <a asp-controller="KhachHang" asp-action="TrangChu" aria-current="@(laTrangChu ? "page" : null)">Trang chủ</a>
+                <a asp-controller="KhachHang" asp-action="TimChuyenXe" aria-current="@(laDatVe ? "page" : null)">Tìm chuyến</a>
+                <a asp-controller="KhamPha" asp-action="TrangChu" aria-current="@(boDieuKhien == "KhamPha" ? "page" : null)">Khám phá</a>
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    <a asp-controller="KhachHang" asp-action="VeCuaToi" aria-current="@(laVe ? "page" : null)">Vé của tôi</a>
+                    @if (User.IsInRole("QuanTri"))
+                    {
+                        <a asp-controller="QuanTri" asp-action="TongQuan" aria-current="@(laQuanTri ? "page" : null)">Quản trị</a>
+                    }
+                }
+            </nav>
+            <div class="tai-khoan-menu">
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    <span class="ten-nguoi-dung" title="@User.Identity.Name">@User.Identity.Name</span>
+                    <form asp-controller="TaiKhoan" asp-action="DangXuat" method="post"><button type="submit" class="nut nut-phu nut-nho">Đăng xuất</button></form>
+                }
+                else
+                {
+                    <a class="nut nut-chinh nut-nho" asp-controller="TaiKhoan" asp-action="DangNhap">Đăng nhập</a>
+                }
+            </div>
+        </div>
+    </header>
+    <main class="khung noi-dung @(laQuanTri ? "khung-quan-tri" : "")" id="noi-dung-chinh">
+        @if (laQuanTri)
+        {
+            <aside class="thanh-ben-quan-tri">
+                <div class="dau-menu-quan-tri"><strong>Quản trị DGVeRe</strong></div>
+                @await Html.PartialAsync("_MenuQuanTri")
+            </aside>
+        }
+        <div class="@(laQuanTri ? "noi-dung-quan-tri" : "noi-dung-khach")">
+            @if (TempData["ThongBao"] is string thongBao)
+            {
+                <div class="thong-bao" role="status">@await Html.PartialAsync("_BieuTuong", "alert")<span>@thongBao</span></div>
+            }
+            @RenderBody()
+        </div>
+    </main>
+    <footer class="chan-trang"><div class="khung">
+        <a class="thuong-hieu" asp-controller="KhachHang" asp-action="TrangChu"><span class="logo">DG</span><span>DGVeRe</span></a>
+        <p>© @DateTime.Now.Year DGVeRe<br />Đồ án minh họa · Thanh toán trực tuyến mô phỏng</p>
+        <div class="chan-lien-ket"><a asp-controller="KhachHang" asp-action="TimChuyenXe">Tìm chuyến</a><a asp-controller="KhamPha" asp-action="TrangChu">Khám phá</a><a href="/rss/chuyen-xe.xml" target="_blank" rel="noopener">RSS 2.0</a></div>
+    </div></footer>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

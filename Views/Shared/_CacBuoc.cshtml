@@ -1,0 +1,9 @@
+@model int
+@{ var cacBuoc = new[] { "Chọn ghế", "Điểm đón", "Điểm trả", "Hành khách", "Thanh toán" }; }
+<ol class="cac-buoc" aria-label="Tiến trình đặt vé">
+    @for (var i = 0; i < cacBuoc.Length; i++)
+    {
+        var buoc = i + 1;
+        <li class="@(buoc == Model ? "dang-chon" : buoc < Model ? "hoan-tat" : "")" aria-current="@(buoc == Model ? "step" : null)"><span class="so-buoc" aria-hidden="true">@(buoc < Model ? "✓" : buoc.ToString())</span><span>@cacBuoc[i]</span></li>
+    }
+</ol>
