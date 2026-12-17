@@ -1,0 +1,32 @@
+@model TimChuyenXeViewModel
+@{ ViewData["Title"] = "Tìm chuyến xe"; var tinhThanh = (List<string>)ViewBag.TinhThanh; }
+<section class="dau-muc"><span class="nhan">TÌM CHUYẾN · CHỌN HÀNH TRÌNH</span><h1>Đi đâu cũng có lựa chọn.</h1><p>Chọn điểm đi, điểm đến và ngày khởi hành để tìm chuyến phù hợp với bạn.</p></section>
+<div class="the bo-loc">
+    <form asp-action="TimChuyenXe" method="get" class="luoi-loc">
+        <label>Điểm xuất phát<select name="diemDi" required><option value="">Chọn điểm đi</option>@foreach (var tinh in tinhThanh) { <option value="@tinh" selected="@(Model.DiemDi == tinh)">@tinh</option> }</select></label>
+        <label>Điểm đến<select name="diemDen" required><option value="">Chọn điểm đến</option>@foreach (var tinh in tinhThanh) { <option value="@tinh" selected="@(Model.DiemDen == tinh)">@tinh</option> }</select></label>
+        <label>Ngày khởi hành<input type="date" name="ngayDi" value="@(Model.NgayDi?.ToString("yyyy-MM-dd"))" /></label>
+        <button class="nut nut-chinh" type="submit">@await Html.PartialAsync("_BieuTuong", "search") Tìm chuyến</button>
+    </form>
+</div>
+<div class="tieu-de-hang muc-nho"><h2>@Model.DanhSachChuyen.Count chuyến phù hợp</h2><span class="chu-mo">Giá hiển thị cho 1 ghế</span></div>
+<div class="danh-sach-chuyen">
+    @foreach (var chuyen in Model.DanhSachChuyen)
+    {
+        <article class="the ket-qua-chuyen">
+            <div class="khoi-chuyen">
+                <div class="dong-nha-xe"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "bus")</span><span class="nhan-nha-xe">@chuyen.TenNhaXe</span><span class="tag">@chuyen.LoaiXe</span></div>
+                <div class="hanh-trinh-chuyen">
+                    <div><strong>@chuyen.GioKhoiHanh.ToString("HH:mm")</strong><b>@chuyen.DiemDi</b><small>@chuyen.GioKhoiHanh.ToString("dd/MM/yyyy")</small></div>
+                    <div class="duong-hanh-trinh">@chuyen.BienSo</div>
+                    <div><strong>@(chuyen.GioDenDuKien?.ToString("HH:mm") ?? "—")</strong><b>@chuyen.DiemDen</b><small>Đến dự kiến</small></div>
+                </div>
+            </div>
+            <div class="chuyen-gia"><div><small>Giá mỗi ghế</small><br /><strong>@chuyen.GiaHienThi.ToString("N0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")) đ</strong></div><a class="nut nut-chinh" asp-action="ChonGhe" asp-route-id="@chuyen.MaChuyen">Chọn ghế @await Html.PartialAsync("_BieuTuong", "arrow")</a></div>
+        </article>
+    }
+    @if (Model.DanhSachChuyen.Count == 0)
+    {
+        <div class="the trong"><span class="bieu-tuong-trong">@await Html.PartialAsync("_BieuTuong", "search")</span><h2>Chưa tìm thấy chuyến phù hợp</h2><p>Hãy thử đổi ngày khởi hành hoặc điểm đi, điểm đến ở bộ lọc phía trên.</p><a class="nut nut-phu" asp-action="TimChuyenXe">Xem tất cả chuyến</a></div>
+    }
+</div>

@@ -1,0 +1,62 @@
+@model XacNhanDiemDonViewModel
+@{
+    ViewData["Title"] = "Chọn điểm đón";
+    var tenDiemDaChon = Model.DanhSachTram.FirstOrDefault(tram => tram.MaTram == Model.MaTramDon)?.TenTram ?? "Chưa chọn";
+}
+<section class="dau-muc">
+    <h1>Chọn điểm đón</h1>
+    <p>@Model.ChuyenXe.TenNhaXe · @Model.ChuyenXe.DiemDi → @Model.ChuyenXe.DiemDen · @Model.CacGhe.Count ghế đã chọn</p>
+</section>
+@await Html.PartialAsync("_CacBuoc", 2)
+<div class="luoi-dat-ve">
+    <section class="the">
+        <div class="dau-the"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "pin")</span><div><h2>Bạn muốn lên xe ở đâu?</h2><p>Chọn nơi thuận tiện để lên xe. Giờ tại mỗi điểm là thời gian dự kiến.</p></div></div>
+        <form asp-action="LuuDiemDon" method="post" class="bieu-mau">
+            @if (Model.DanhSachTram.Count > 0)
+            {
+                <div class="bo-tim-diem">
+                    <div class="o-tim">
+                        @await Html.PartialAsync("_BieuTuong", "search")
+                        <input type="search" id="loc-tram-don" data-loc-diem="ds-tram-don" data-thong-bao="so-diem-don" data-canh-bao="canh-bao-loc-don" data-nhan-diem="đón" placeholder="Tìm bến xe, tên đường, địa chỉ..." aria-label="Tìm điểm đón" aria-controls="ds-tram-don" />
+                    </div>
+                    <div class="ket-qua-loc" role="status" id="so-diem-don">@Model.DanhSachTram.Count điểm đón</div>
+                </div>
+                <div class="danh-sach-diem" id="ds-tram-don" role="group" aria-label="Danh sách điểm đón">
+                    @foreach (var tram in Model.DanhSachTram)
+                    {
+                        <div class="lua-chon-tram">
+                            <input id="tram-don-@tram.MaTram" type="radio" name="maTramDon" value="@tram.MaTram" checked="@(Model.MaTramDon == tram.MaTram)" required />
+                            <label class="noi-dung-tram" for="tram-don-@tram.MaTram">
+                                <span class="gio-tram">@Model.ChuyenXe.GioKhoiHanh.AddMinutes(tram.PhutSauXuatBen).ToString("HH:mm") <span>Dự kiến</span></span>
+                                <strong>@tram.TenTram</strong>
+                                <small>@tram.DiaChi</small>
+                            </label>
+                            <a class="ban-do-link" href="https://www.google.com/maps/search/?api=1&amp;query=@Uri.EscapeDataString(tram.TenTram + " " + tram.DiaChi)" target="_blank" rel="noopener noreferrer" aria-label="Xem bản đồ @tram.TenTram (mở tab mới)">@await Html.PartialAsync("_BieuTuong", "pin")<span>Bản đồ</span></a>
+                        </div>
+                    }
+                    <p class="khong-co-diem chu-mo" hidden>Không tìm thấy điểm phù hợp. Hãy thử tên đường khác hoặc xóa từ khóa.</p>
+                </div>
+                <p id="canh-bao-loc-don" class="canh-bao-loc" role="status" hidden>Điểm đã chọn nằm ngoài kết quả tìm kiếm. Hãy xóa từ khóa hoặc chọn một điểm đang hiển thị.</p>
+            }
+            else
+            {
+                <p class="thong-bao">Nhà xe chưa cấu hình điểm đón. Vui lòng liên hệ bộ phận quản lý.</p>
+            }
+            <details class="ghi-chu-don" open="@(!string.IsNullOrWhiteSpace(Model.GhiChuDon))">
+                <summary>Ghi chú cho nhà xe <span class="nhan-phu">(không bắt buộc)</span></summary>
+                <textarea name="ghiChuDon" rows="2" maxlength="300" aria-label="Ghi chú cho nhà xe" placeholder="Thêm hướng dẫn để nhà xe dễ đón bạn...">@Model.GhiChuDon</textarea>
+            </details>
+            <div class="hang-dieu-huong">
+                <a class="lien-ket" asp-action="ChonGhe" asp-route-id="@Model.ChuyenXe.MaChuyen">← Chọn lại ghế</a>
+                <button type="submit" class="nut nut-chinh" data-tiep-diem disabled="@(Model.DanhSachTram.Count == 0)">Tiếp tục chọn điểm trả @await Html.PartialAsync("_BieuTuong", "arrow")</button>
+            </div>
+        </form>
+    </section>
+    <aside class="the tom-tat-dat-ve">
+        <span class="nhan">VÉ CỦA BẠN</span><h2>Tóm tắt hành trình</h2>
+        @await Html.PartialAsync("_TomTatHanhTrinh", Model.ChuyenXe)
+        <dl><dt>Ghế đã chọn</dt><dd>@string.Join(", ", Model.CacGhe)</dd><dt>Số hành khách</dt><dd>@Model.CacGhe.Count người</dd><dt>Điểm đón</dt><dd data-diem-da-chon="ds-tram-don">@tenDiemDaChon</dd><dt>Tổng tạm tính</dt><dd class="gia-dam">@Model.TongTien.ToString("N0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")) đ</dd></dl>
+        <form asp-action="HuyDatVe" method="post"><button type="submit" class="nut nut-phu nut-rong">Hủy đặt vé</button></form>
+        <div class="ghi-chu-nho">Ghế được xác nhận sau khi hoàn tất đặt vé.</div>
+    </aside>
+</div>

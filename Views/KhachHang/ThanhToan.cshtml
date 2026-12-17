@@ -1,0 +1,35 @@
+@model ThanhToanViewModel
+@{ViewData["Title"]="Xác nhận thanh toán";var xe=Model.ChuyenXe;}
+<section class="dau-muc"><h1>Kiểm tra & thanh toán</h1><p>Vui lòng kiểm tra đầy đủ trước khi xác nhận. Ghế chưa được giữ cho đến khi hoàn tất đặt chỗ.</p></section>
+@await Html.PartialAsync("_CacBuoc", 5)
+<div class="luoi-dat-ve"><section class="the">
+ <div class="dau-the"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "ticket")</span><div><h2>Kiểm tra thông tin đặt chỗ</h2><p>Chỉ còn một bước nữa để hoàn tất hành trình.</p></div></div>
+ <div class="luoi-chi-tiet">
+  <div><span>Nhà xe</span><strong>@xe.TenNhaXe</strong></div><div><span>Biển số xe</span><strong>@xe.BienSo</strong></div>
+  <div><span>Hành trình</span><strong>@xe.DiemDi → @xe.DiemDen</strong></div>
+  <div><span>Loại xe</span><strong>@xe.LoaiXe</strong></div>
+  <div><span>Giờ chạy</span><strong>@xe.GioKhoiHanh.ToString("dd/MM/yyyy HH:mm")</strong></div>
+  <div><span>Giờ đến dự kiến</span><strong>@(xe.GioDenDuKien?.ToString("dd/MM/yyyy HH:mm") ?? "Chưa cập nhật")</strong></div>
+  <div><span>Ghế đã chọn</span><strong>@string.Join(", ",Model.CacGhe)</strong></div>
+  <div><span>Số lượng ghế</span><strong>@Model.CacGhe.Count</strong></div>
+  <div><span>Hành khách liên hệ</span><strong>@Model.HoTen</strong></div><div><span>Điện thoại</span><strong>@Model.SoDienThoai</strong></div>
+  <div><span>Điểm đón</span><strong>@Model.TramDon.TenTram</strong><small>@Model.TramDon.DiaChi · @xe.GioKhoiHanh.AddMinutes(Model.TramDon.PhutSauXuatBen).ToString("HH:mm") (dự kiến)</small></div>
+  <div><span>Điểm trả</span><strong>@Model.TramTra.TenTram</strong><small>@Model.TramTra.DiaChi · @xe.GioKhoiHanh.AddMinutes(Model.TramTra.PhutSauXuatBen).ToString("HH:mm") (dự kiến)</small></div>
+  @if(!string.IsNullOrWhiteSpace(Model.GhiChuDon)){<div><span>Ghi chú</span><strong>@Model.GhiChuDon</strong></div>}
+ </div>
+ <hr class="ngan-muc" />
+ <h2>Chọn hình thức thanh toán</h2>
+ <form asp-action="DatVe" method="post" class="bieu-mau">
+  <label class="lua-chon-thanh-toan"><input type="radio" name="hinhThucThanhToan" value="TaiQuay" checked required /><span><strong>Thanh toán tại quầy</strong><small>Đặt chỗ trước, thanh toán trực tiếp với nhà xe.</small></span></label>
+  <label class="lua-chon-thanh-toan"><input type="radio" name="hinhThucThanhToan" value="MoPhong" required /><span><strong>Thanh toán trực tuyến mô phỏng</strong><small>Chỉ minh họa thao tác, không thu tiền thật.</small></span></label>
+  <p class="chu-mo">Dự án học tập: không thực hiện giao dịch ngân hàng thực tế.</p>
+  <button class="nut nut-chinh nut-rong" type="submit">Xác nhận đặt @Model.CacGhe.Count ghế · @Model.TongTien.ToString("N0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")) đ</button>
+ </form>
+ <div class="nhom-nut"><a class="nut nut-phu" asp-action="ThongTinHanhKhach">← Sửa thông tin</a><a class="nut nut-phu" asp-action="XacNhanDiemDon">Đổi điểm đón/trả</a></div>
+</section><aside class="the tom-tat-dat-ve"><span class="nhan">VÉ CỦA BẠN</span><h2>Chi tiết thanh toán</h2>
+@await Html.PartialAsync("_TomTatHanhTrinh", xe)
+<dl>
+ <dt>Giá mỗi ghế</dt><dd>@Model.GiaMotGhe.ToString("N0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")) đ</dd>
+ <dt>Số ghế</dt><dd>@Model.CacGhe.Count</dd>
+ <dt>Tổng cộng</dt><dd class="gia-dam">@Model.TongTien.ToString("N0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")) đ</dd>
+ </dl><form asp-action="HuyDatVe" method="post"><button class="nut nut-phu nut-rong">Hủy đặt vé</button></form></aside></div>
