@@ -1,0 +1,121 @@
+@{
+    ViewData["Title"] = "XML Web Service & RSS 2.0";
+}
+<section class="dau-muc">
+    <span class="nhan">CÔNG NGHỆ XML · WEB SERVICE &amp; RSS 2.0</span>
+    <h1>XML Web Service &amp; Nguồn cấp RSS 2.0</h1>
+    <p>Hệ thống cung cấp nguồn cấp tin <strong>RSS 2.0</strong> và các API trả về dữ liệu chuẩn <code>application/xml</code> phục vụ tích hợp hệ thống bên thứ ba theo kiến trúc hướng dịch vụ XML.</p>
+</section>
+
+<div class="the muc-nho">
+    <h2>Danh sách endpoint XML &amp; RSS công khai</h2>
+    <div class="bang-cuon">
+        <table>
+            <thead>
+                <tr><th>Dịch vụ</th><th>Endpoint</th><th>Định dạng</th><th>Thử nghiệm nhanh</th></tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>RSS 2.0 Lịch chuyến xe mở bán</strong><small>Chứa các chuyến xe sắp chạy và giá đã áp dụng quy tắc XML</small></td>
+                    <td><code>/rss/chuyen-xe.xml</code></td>
+                    <td><code>application/rss+xml</code></td>
+                    <td>
+                        <div class="nhom-nut-nho">
+                            <button type="button" class="nut nut-chinh nut-nho nut-thu-xml" data-url="/rss/chuyen-xe.xml">Gọi thử</button>
+                            <a class="lien-ket" href="/rss/chuyen-xe.xml" target="_blank" rel="noopener">Mở tab mới</a>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>API Danh sách chuyến xe XML</strong><small>Có thể lọc <code>?diemDi=Huế&amp;diemDen=Đà Nẵng</code></small></td>
+                    <td><code>/api/xml/chuyen-xe</code></td>
+                    <td><code>application/xml</code></td>
+                    <td>
+                        <div class="nhom-nut-nho">
+                            <button type="button" class="nut nut-chinh nut-nho nut-thu-xml" data-url="/api/xml/chuyen-xe">Gọi thử</button>
+                            <a class="lien-ket" href="/api/xml/chuyen-xe" target="_blank" rel="noopener">Mở tab mới</a>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>API Tính giá vé động XML</strong><small>Áp dụng <code>QuyTacGiaVe.xml</code> cho <code>maChuyen=1</code></small></td>
+                    <td><code>/api/xml/tinh-gia?maChuyen=1</code></td>
+                    <td><code>application/xml</code></td>
+                    <td>
+                        <div class="nhom-nut-nho">
+                            <button type="button" class="nut nut-chinh nut-nho nut-thu-xml" data-url="/api/xml/tinh-gia?maChuyen=1">Gọi thử</button>
+                            <a class="lien-ket" href="/api/xml/tinh-gia?maChuyen=1" target="_blank" rel="noopener">Mở tab mới</a>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>API Tra cứu vé chuẩn ThongTinVe.xsd</strong><small>Tra cứu vé mẫu <code>DGV-MAU00001</code> (đã che giữa SĐT)</small></td>
+                    <td><code>/api/xml/tra-cuu-ve?maDatCho=DGV-MAU00001</code></td>
+                    <td><code>application/xml</code></td>
+                    <td>
+                        <div class="nhom-nut-nho">
+                            <button type="button" class="nut nut-chinh nut-nho nut-thu-xml" data-url="/api/xml/tra-cuu-ve?maDatCho=DGV-MAU00001">Gọi thử</button>
+                            <a class="lien-ket" href="/api/xml/tra-cuu-ve?maDatCho=DGV-MAU00001" target="_blank" rel="noopener">Mở tab mới</a>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>API Danh mục 34 tỉnh/thành XML</strong><small>Đọc từ <code>TinhThanh.xml</code> có kiểm tra XSD</small></td>
+                    <td><code>/api/xml/tinh-thanh</code></td>
+                    <td><code>application/xml</code></td>
+                    <td>
+                        <div class="nhom-nut-nho">
+                            <button type="button" class="nut nut-chinh nut-nho nut-thu-xml" data-url="/api/xml/tinh-thanh">Gọi thử</button>
+                            <a class="lien-ket" href="/api/xml/tinh-thanh" target="_blank" rel="noopener">Mở tab mới</a>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>API Quy tắc giá vé XML</strong><small>Đọc từ <code>QuyTacGiaVe.xml</code> có kiểm tra XSD</small></td>
+                    <td><code>/api/xml/quy-tac-gia</code></td>
+                    <td><code>application/xml</code></td>
+                    <td>
+                        <div class="nhom-nut-nho">
+                            <button type="button" class="nut nut-chinh nut-nho nut-thu-xml" data-url="/api/xml/quy-tac-gia">Gọi thử</button>
+                            <a class="lien-ket" href="/api/xml/quy-tac-gia" target="_blank" rel="noopener">Mở tab mới</a>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<section class="the muc-nho">
+    <div class="thanh-cong-cu-xml">
+        <div>
+            <h2>Kết quả phản hồi XML trực tiếp</h2>
+            <p class="chu-mo" id="trang-thai-xml">Nhấn <strong>Gọi thử</strong> ở bất kỳ endpoint nào phía trên để xem dữ liệu XML trả về.</p>
+        </div>
+    </div>
+    <pre class="khung-xml" id="ket-qua-dich-vu-xml">&lt;!-- Kết quả XML sẽ hiển thị tại đây --&gt;</pre>
+</section>
+
+@section Scripts {
+<script>
+(() => {
+    const khung = document.getElementById('ket-qua-dich-vu-xml');
+    const trangThai = document.getElementById('trang-thai-xml');
+    document.querySelectorAll('.nut-thu-xml').forEach(nut => {
+        nut.addEventListener('click', async () => {
+            const url = nut.dataset.url;
+            trangThai.textContent = `Đang gọi ${url}...`;
+            try {
+                const res = await fetch(url, { headers: { 'Accept': 'application/xml, application/rss+xml' } });
+                const text = await res.text();
+                trangThai.textContent = `HTTP ${res.status} · Content-Type: ${res.headers.get('content-type') || 'xml'} · Endpoint: ${url}`;
+                khung.textContent = text;
+            } catch (err) {
+                trangThai.textContent = `Lỗi kết nối tới ${url}`;
+                khung.textContent = String(err);
+            }
+        });
+    });
+})();
+</script>
+}

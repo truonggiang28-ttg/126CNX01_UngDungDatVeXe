@@ -1,0 +1,116 @@
+@model KiemTraXsdViewModel
+@{
+    ViewData["Title"] = "Kiểm tra hợp lệ XSD";
+}
+<section class="dau-muc">
+    <span class="nhan">CÔNG NGHỆ XML · KIỂM TRA HỢP LỆ LƯỢC ĐỒ XSD</span>
+    <h1>Kiểm tra hợp lệ XML Schema (XSD)</h1>
+    <p>Sử dụng <code>XmlReaderSettings</code> (<code>ValidationType.Schema</code>, cấm DTD chống XXE) để phát hiện lỗi cú pháp XML và lỗi vi phạm kiểu dữ liệu, ràng buộc khóa/liệt kê theo từng dòng và cột.</p>
+</section>
+
+<div class="the muc-nho">
+    <h2>1. Sức khỏe các tệp XML đang có trong hệ thống (@Model.SucKhoeHeThong.Count tệp)</h2>
+    <div class="bang-cuon">
+        <table>
+            <thead>
+                <tr><th>Tệp XML</th><th>Lược đồ XSD</th><th>Trạng thái</th><th>Chi tiết</th></tr>
+            </thead>
+            <tbody>
+                @foreach (var muc in Model.SucKhoeHeThong)
+                {
+                    <tr>
+                        <td><code>@muc.TenTaiLieu</code></td>
+                        <td><code>@muc.TenSchema</code></td>
+                        <td>
+                            @if (muc.HopLe)
+                            {
+                                <span class="nhan-hop-le">Hợp lệ</span>
+                            }
+                            else
+                            {
+                                <span class="nhan-loi">Có @muc.DanhSachLoi.Count lỗi</span>
+                            }
+                        </td>
+                        <td>
+                            @if (muc.HopLe)
+                            {
+                                <span class="chu-mo">Đạt chuẩn W3C XML Schema</span>
+                            }
+                            else
+                            {
+                                @string.Join("; ", muc.DanhSachLoi.Select(l => $"Dòng {l.Dong}: {l.NoiDung}"))
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="the muc-nho">
+    <div class="thanh-cong-cu-xml">
+        <h2>2. Công cụ kiểm thử XML theo XSD tương tác</h2>
+        <div class="nhom-nut-nho">
+            <a class="nut nut-phu nut-nho" asp-action="KiemTraXsd" asp-route-schema="@Model.SchemaDangChon" asp-route-mauLoi="false">Nạp mẫu hợp lệ</a>
+            <a class="nut nut-nho nut-xoa" asp-action="KiemTraXsd" asp-route-schema="@Model.SchemaDangChon" asp-route-mauLoi="true">Nạp mẫu lỗi cố ý</a>
+        </div>
+    </div>
+
+    <form asp-action="KiemTraXsd" method="post" class="bieu-mau">
+        <label>Chọn lược đồ XSD đối chiếu
+            <select name="schema" onchange="window.location='@Url.Action("KiemTraXsd")?schema=' + encodeURIComponent(this.value)">
+                @foreach (var s in Model.CacSchema)
+                {
+                    <option value="@s" selected="@(s == Model.SchemaDangChon)">@($"{s}.xsd")</option>
+                }
+            </select>
+        </label>
+        <label>Nội dung tài liệu XML cần kiểm tra
+            <textarea name="noiDungXml" class="nhap-xml" rows="12" required>@Model.NoiDungXml</textarea>
+        </label>
+        <div>
+            <button type="submit" class="nut nut-chinh">Kiểm tra hợp lệ với @($"{Model.SchemaDangChon}.xsd")</button>
+        </div>
+    </form>
+
+    @if (Model.KetQua is not null)
+    {
+        <div class="muc-nho">
+            @if (Model.KetQua.HopLe)
+            {
+                <div class="thanh-cong">
+                    <span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "check")</span>
+                    <div>
+                        <h3 style="margin:0 0 4px;">XML hoàn toàn hợp lệ với @Model.KetQua.TenSchema</h3>
+                        <p>Không phát hiện lỗi cú pháp hay vi phạm ràng buộc cấu trúc XSD.</p>
+                    </div>
+                </div>
+            }
+            else
+            {
+                <div class="muc-bao-cao can-xu-ly">
+                    <span class="nhan-trang-thai">Không hợp lệ · Phát hiện @Model.KetQua.DanhSachLoi.Count lỗi</span>
+                    <div class="bang-cuon muc-nho">
+                        <table>
+                            <thead>
+                                <tr><th>Dòng</th><th>Cột</th><th>Mức độ</th><th>Thông báo từ trình kiểm tra XSD</th></tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var loi in Model.KetQua.DanhSachLoi)
+                                {
+                                    <tr>
+                                        <td>@loi.Dong</td>
+                                        <td>@loi.Cot</td>
+                                        <td><code>@loi.MucDo</code></td>
+                                        <td>@loi.NoiDung</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
