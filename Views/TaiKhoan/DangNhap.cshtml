@@ -1,0 +1,14 @@
+@model DangNhapViewModel
+@{ ViewData["Title"]="Đăng nhập"; }
+<section class="bo-cuc-tai-khoan">
+<aside class="loi-chao-tai-khoan"><span class="nhan">ĐỒNG HÀNH CÙNG DGVeRe</span><h2>Đi đâu cũng được.<br />Miễn là có hành trình.</h2><p>Chọn chỗ ngồi yêu thích, quản lý vé và sẵn sàng cho chuyến đi tiếp theo.</p>@await Html.PartialAsync("_MinhHoaHanhTrinh")</aside>
+<div class="khung-tai-khoan"><span class="nhan">CHÀO MỪNG TRỞ LẠI</span><h1>Đăng nhập</h1><p class="chu-mo">Tiếp tục hành trình và quản lý vé.</p>
+<form asp-action="DangNhap" method="post" class="bieu-mau">
+  <input type="hidden" name="returnUrl" value="@ViewBag.DuongDanTroLai" />
+  <div asp-validation-summary="ModelOnly" class="loi-form"></div>
+  <label>Email<input asp-for="Email" type="email" autocomplete="email" required placeholder="email@example.com" /><span asp-validation-for="Email" class="loi-form"></span></label>
+  <label>Mật khẩu<input asp-for="MatKhau" type="password" autocomplete="current-password" required /><span asp-validation-for="MatKhau" class="loi-form"></span></label>
+  <button class="nut nut-chinh nut-rong" type="submit">Đăng nhập</button>
+</form><p class="chu-mo">Chưa có tài khoản? <a class="lien-ket" asp-action="DangKy">Đăng ký</a></p></div>
+
+</section>

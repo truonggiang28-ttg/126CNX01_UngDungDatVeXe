@@ -1,0 +1,2 @@
+@{ ViewData["Title"] = "Không có quyền truy cập"; }
+<section class="the trong"><span class="bieu-tuong-trong">@await Html.PartialAsync("_BieuTuong", "shield")</span><span class="nhan">KHU VỰC DÀNH CHO QUẢN TRỊ</span><h1>Bạn chưa có quyền truy cập</h1><p>Tính năng này yêu cầu tài khoản quản trị. Bạn vẫn có thể tìm chuyến và quản lý các vé của mình.</p><a class="nut nut-chinh" asp-controller="KhachHang" asp-action="TrangChu">Về trang chủ</a></section>
