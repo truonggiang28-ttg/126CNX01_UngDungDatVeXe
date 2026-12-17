@@ -1,0 +1,113 @@
+@model List<QuyTacGiaVeModel>
+@{
+    ViewData["Title"] = "Quy tắc giá vé XML (DOM)";
+    var dangSua = ViewBag.DangSua as QuyTacGiaVeModel;
+    var loaiHienTai = dangSua?.Loai ?? "NgayLe";
+}
+<section class="dau-muc">
+    <span class="nhan">CÔNG NGHỆ XML · THÊM / SỬA / XÓA XML DOM</span>
+    <h1>Quản lý quy tắc giá vé động</h1>
+    <p>Thêm, sửa, xóa trực tiếp các nút <code>&lt;QuyTac&gt;</code> trong <code>Xml/QuyTacGiaVe.xml</code> bằng <code>XmlDocument</code> (XML DOM) và xác thực tức thì qua <code>QuyTacGiaVe.xsd</code>. Giá vé đặt chỗ cập nhật ngay không cần sửa mã C#.</p>
+</section>
+
+<div class="luoi-quan-tri">
+    <section class="the">
+        <h2>@(dangSua is not null ? $"Sửa quy tắc {dangSua.Ma}" : "Thêm quy tắc mới")</h2>
+        <form asp-action="LuuQuyTacGia" method="post" class="bieu-mau">
+            <input type="hidden" name="maCu" value="@dangSua?.Ma" />
+            <label>Mã quy tắc (IN HOA, số, _ hoặc -)
+                <input name="Ma" value="@dangSua?.Ma" placeholder="VD: NOEL_24" maxlength="30" required />
+            </label>
+            <label>Loại quy tắc
+                <select name="Loai" id="chon-loai-quy-tac">
+                    <option value="NgayLe" selected="@(loaiHienTai == "NgayLe")">NgayLe — Tăng/giảm theo ngày (MM-dd)</option>
+                    <option value="DatSom" selected="@(loaiHienTai == "DatSom")">DatSom — Đặt trước tối thiểu số ngày</option>
+                    <option value="GioChot" selected="@(loaiHienTai == "GioChot")">GioChot — Sát giờ chạy tối đa số giờ</option>
+                </select>
+            </label>
+            <label data-nhom-loai="NgayLe">Ngày áp dụng (MM-dd)
+                <input name="Ngay" value="@dangSua?.Ngay" placeholder="VD: 12-24 hoặc 01-01" maxlength="5" />
+            </label>
+            <label data-nhom-loai="DatSom">Số ngày đặt trước tối thiểu
+                <input type="number" name="SoNgayToiThieu" min="0" max="365" value="@(dangSua?.SoNgayToiThieu ?? 14)" />
+            </label>
+            <label data-nhom-loai="GioChot">Số giờ chót tối đa
+                <input type="number" name="SoGioToiDa" min="0" max="720" value="@(dangSua?.SoGioToiDa ?? 24)" />
+            </label>
+            <label>Phần trăm điều chỉnh (+ tăng, - giảm)
+                <input type="number" step="0.5" min="-90" max="300" name="PhanTram" value="@(dangSua?.PhanTram ?? 10)" required />
+            </label>
+            <button type="submit" class="nut nut-chinh">@(dangSua is not null ? "Cập nhật vào XML" : "Thêm vào QuyTacGiaVe.xml")</button>
+            @if (dangSua is not null)
+            {
+                <a class="nut nut-phu" asp-action="QuyTacGiaVe">Hủy sửa</a>
+            }
+        </form>
+    </section>
+
+    <section class="the">
+        <h2>Danh sách quy tắc đang áp dụng (@Model.Count)</h2>
+        <div class="bang-cuon">
+            <table>
+                <thead>
+                    <tr><th>Mã</th><th>Loại</th><th>Điều kiện</th><th>Phần trăm</th><th>Thao tác DOM</th></tr>
+                </thead>
+                <tbody>
+                    @foreach (var q in Model)
+                    {
+                        var dieuKien = q.Loai switch
+                        {
+                            "NgayLe" => $"Ngày {q.Ngay} (MM-dd)",
+                            "DatSom" => $"Đặt trước ≥ {q.SoNgayToiThieu} ngày",
+                            "GioChot" => $"Còn ≤ {q.SoGioToiDa} giờ",
+                            _ => ""
+                        };
+                        <tr>
+                            <td><code>@q.Ma</code></td>
+                            <td>@q.Loai</td>
+                            <td>@dieuKien</td>
+                            <td><strong>@(q.PhanTram >= 0 ? $"+{q.PhanTram}%" : $"{q.PhanTram}%")</strong></td>
+                            <td>
+                                <div class="nhom-nut-nho">
+                                    <a class="lien-ket" asp-action="QuyTacGiaVe" asp-route-sua="@q.Ma">Sửa</a>
+                                    <form asp-action="XoaQuyTacGia" method="post">
+                                        <input type="hidden" name="ma" value="@q.Ma" />
+                                        <button type="submit" class="nut nut-nho nut-xoa">Xóa</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </section>
+</div>
+
+<section class="the muc-nho">
+    <div class="thanh-cong-cu-xml">
+        <div>
+            <h2>Nội dung tệp <code>Xml/QuyTacGiaVe.xml</code></h2>
+            <p class="chu-mo">Cập nhật trực tiếp qua <code>XmlDocument</code> và kiểm tra hợp lệ theo <code>Xml/Schemas/QuyTacGiaVe.xsd</code>.</p>
+        </div>
+        <a class="nut nut-phu nut-nho" href="/api/xml/quy-tac-gia" target="_blank" rel="noopener">Mở qua XML Web Service</a>
+    </div>
+    <pre class="khung-xml">@ViewBag.NoiDungXml</pre>
+</section>
+
+@section Scripts {
+<script>
+(() => {
+    const chonLoai = document.getElementById('chon-loai-quy-tac');
+    const nhom = document.querySelectorAll('[data-nhom-loai]');
+    const capNhat = () => {
+        const giaTri = chonLoai.value;
+        nhom.forEach(el => {
+            el.hidden = el.dataset.nhomLoai !== giaTri;
+        });
+    };
+    chonLoai.addEventListener('change', capNhat);
+    capNhat();
+})();
+</script>
+}

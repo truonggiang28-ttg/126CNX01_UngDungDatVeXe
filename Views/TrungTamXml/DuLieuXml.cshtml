@@ -1,0 +1,278 @@
+@model DuLieuXmlViewModel
+@{
+    ViewData["Title"] = "CSDL ↔ XML & DOM";
+    var tepHienTai = Model.CacTep.FirstOrDefault(t => t.TenBang == Model.BangDangChon);
+}
+<section class="dau-muc">
+    <span class="nhan">CÔNG NGHỆ XML · FORM DATABASE ↔ XML &amp; DOM</span>
+    <h1>Đồng bộ CSDL &amp; thao tác XML DOM</h1>
+    <p>Xuất dữ liệu SQL Server thành các tệp XML chuẩn XSD, chỉnh sửa trực tiếp nút bằng <code>XmlDocument</code> (<code>AppendChild</code>, <code>ReplaceChild</code>, <code>RemoveChild</code>) và đồng bộ ngược vào SQL Server.</p>
+</section>
+
+<div class="the">
+    <div class="thanh-cong-cu-xml">
+        <div>
+            <h2>1. Trạng thái kho dữ liệu XML (<code>App_Data/XmlDb/</code>)</h2>
+            <p class="chu-mo">Mỗi tệp XML sau khi tạo hoặc sửa đều được kiểm tra hợp lệ bằng lược đồ XSD tương ứng.</p>
+        </div>
+        <form asp-action="XuatSqlRaXml" method="post">
+            <input type="hidden" name="bang" value="TatCa" />
+            <button type="submit" class="nut nut-chinh">Xuất toàn bộ SQL → XML</button>
+        </form>
+    </div>
+
+    <div class="bang-cuon">
+        <table>
+            <thead>
+                <tr>
+                    <th>Bảng dữ liệu</th>
+                    <th>Tệp XML</th>
+                    <th>Lược đồ XSD</th>
+                    <th>Số bản ghi</th>
+                    <th>Kiểm tra XSD</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var tep in Model.CacTep)
+                {
+                    <tr>
+                        <td><strong>@tep.TieuDe</strong><small>@tep.TenBang</small></td>
+                        <td><code>@tep.TenTep</code><small>@(tep.DaTonTai ? $"{tep.KichThuocBytes:N0} bytes · {tep.CapNhatLuc:dd/MM HH:mm:ss}" : "Chưa xuất")</small></td>
+                        <td><code>@tep.TenSchema</code></td>
+                        <td>@(tep.DaTonTai ? tep.SoBanGhi.ToString() : "—")</td>
+                        <td>
+                            @if (!tep.DaTonTai)
+                            {
+                                <span class="chu-mo">Chưa tạo tệp</span>
+                            }
+                            else if (tep.HopLeXsd)
+                            {
+                                <span class="nhan-hop-le">Hợp lệ XSD</span>
+                            }
+                            else
+                            {
+                                <span class="nhan-loi" title="@tep.ThongBaoLoi">Lỗi XSD</span>
+                            }
+                        </td>
+                        <td>
+                            <div class="nhom-nut-nho">
+                                <form asp-action="XuatSqlRaXml" method="post">
+                                    <input type="hidden" name="bang" value="@tep.TenBang" />
+                                    <button type="submit" class="nut nut-phu nut-nho">Xuất SQL → XML</button>
+                                </form>
+                                @if (tep.HoTroDongBoSql && tep.DaTonTai)
+                                {
+                                    <form asp-action="DongBoVeSql" method="post">
+                                        <input type="hidden" name="bang" value="@tep.TenBang" />
+                                        <button type="submit" class="nut nut-chinh nut-nho">Cập nhật XML → SQL</button>
+                                    </form>
+                                }
+                                <a class="lien-ket" asp-action="DuLieuXml" asp-route-bang="@tep.TenBang">Chọn xem</a>
+                                @if (tep.DaTonTai)
+                                {
+                                    <a class="lien-ket" asp-action="TaiXml" asp-route-bang="@tep.TenBang" target="_blank" rel="noopener">Mở XML</a>
+                                }
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="tab-xml muc-nho">
+    @foreach (var tep in Model.CacTep)
+    {
+        <a asp-action="DuLieuXml" asp-route-bang="@tep.TenBang" class="@(tep.TenBang == Model.BangDangChon ? "dang-chon" : "")">@tep.TieuDe (@tep.TenTep)</a>
+    }
+</div>
+
+@if (Model.BangDangChon == "NhaXe")
+{
+    var dangSua = Model.NhaXeDangSua;
+    <div class="luoi-quan-tri">
+        <section class="the">
+            <h2>@(dangSua is not null ? $"Sửa nhà xe #{dangSua.MaNhaXe} (XML DOM)" : "Thêm nhà xe vào XML (DOM)")</h2>
+            <form asp-action="LuuNhaXeXmlDom" method="post" class="bieu-mau">
+                <input type="hidden" name="MaNhaXe" value="@(dangSua?.MaNhaXe ?? 0)" />
+                <input type="hidden" name="laCapNhat" value="@(dangSua is not null ? "true" : "false")" />
+                <label>Tên nhà xe
+                    <input name="TenNhaXe" value="@dangSua?.TenNhaXe" maxlength="120" required />
+                </label>
+                <label>Số điện thoại
+                    <input name="SoDienThoai" value="@dangSua?.SoDienThoai" maxlength="20" />
+                </label>
+                <label>Mô tả
+                    <textarea name="MoTa" rows="3" maxlength="300">@dangSua?.MoTa</textarea>
+                </label>
+                <label class="dong-tich">
+                    <input type="checkbox" name="DangHopTac" value="true" checked="@(dangSua?.DangHopTac ?? true)" />
+                    <input type="hidden" name="DangHopTac" value="false" />
+                    Đang hợp tác
+                </label>
+                <button type="submit" class="nut nut-chinh">@(dangSua is not null ? "Cập nhật node XML" : "Thêm node vào NhaXe.xml")</button>
+                @if (dangSua is not null)
+                {
+                    <a class="nut nut-phu" asp-action="DuLieuXml" asp-route-bang="NhaXe">Hủy sửa</a>
+                }
+            </form>
+        </section>
+
+        <section class="the">
+            <div class="thanh-cong-cu-xml">
+                <h2>Dữ liệu đang lưu trong <code>NhaXe.xml</code> (@Model.DanhSachNhaXeXml.Count bản ghi)</h2>
+                @if (tepHienTai?.DaTonTai == true)
+                {
+                    <form asp-action="DongBoVeSql" method="post">
+                        <input type="hidden" name="bang" value="NhaXe" />
+                        <button type="submit" class="nut nut-chinh nut-nho">Đồng bộ NhaXe.xml → SQL Server</button>
+                    </form>
+                }
+            </div>
+            <div class="bang-cuon">
+                <table>
+                    <thead>
+                        <tr><th>Mã</th><th>Tên nhà xe</th><th>Liên hệ</th><th>Trạng thái</th><th>Thao tác DOM</th></tr>
+                    </thead>
+                    <tbody>
+                        @if (Model.DanhSachNhaXeXml.Count == 0)
+                        {
+                            <tr><td colspan="5" class="chu-mo">Chưa có dữ liệu trong <code>NhaXe.xml</code>. Bấm <strong>Xuất SQL → XML</strong> hoặc thêm mới ở biểu mẫu bên trái.</td></tr>
+                        }
+                        else
+                        {
+                            @foreach (var nx in Model.DanhSachNhaXeXml)
+                            {
+                                <tr>
+                                    <td>#@nx.MaNhaXe</td>
+                                    <td><strong>@nx.TenNhaXe</strong><small>@nx.MoTa</small></td>
+                                    <td>@nx.SoDienThoai</td>
+                                    <td>@(nx.DangHopTac ? "Đang hợp tác" : "Tạm dừng")</td>
+                                    <td>
+                                        <div class="nhom-nut-nho">
+                                            <a class="lien-ket" asp-action="DuLieuXml" asp-route-bang="NhaXe" asp-route-sua="@nx.MaNhaXe">Sửa</a>
+                                            <form asp-action="XoaNhaXeXmlDom" method="post">
+                                                <input type="hidden" name="maNhaXe" value="@nx.MaNhaXe" />
+                                                <button type="submit" class="nut nut-nho nut-xoa">Xóa</button>
+                                            </form>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+}
+else if (Model.BangDangChon == "TuyenDuong")
+{
+    var dangSua = Model.TuyenDangSua;
+    <div class="luoi-quan-tri">
+        <section class="the">
+            <h2>@(dangSua is not null ? $"Sửa tuyến #{dangSua.MaTuyen} (XML DOM)" : "Thêm tuyến vào XML (DOM)")</h2>
+            <form asp-action="LuuTuyenXmlDom" method="post" class="bieu-mau">
+                <input type="hidden" name="MaTuyen" value="@(dangSua?.MaTuyen ?? 0)" />
+                <input type="hidden" name="laCapNhat" value="@(dangSua is not null ? "true" : "false")" />
+                <label>Điểm đi (từ TinhThanh.xml)
+                    <select name="DiemDi" required>
+                        @foreach (var tinh in Model.DanhSachTinh)
+                        {
+                            <option value="@tinh" selected="@(dangSua?.DiemDi == tinh)">@tinh</option>
+                        }
+                    </select>
+                </label>
+                <label>Điểm đến (từ TinhThanh.xml)
+                    <select name="DiemDen" required>
+                        @foreach (var tinh in Model.DanhSachTinh)
+                        {
+                            <option value="@tinh" selected="@(dangSua?.DiemDen == tinh)">@tinh</option>
+                        }
+                    </select>
+                </label>
+                <label>Quãng đường (km)
+                    <input type="number" name="QuangDuongKm" min="1" max="3000" value="@(dangSua?.QuangDuongKm ?? 100)" required />
+                </label>
+                <button type="submit" class="nut nut-chinh">@(dangSua is not null ? "Cập nhật node XML" : "Thêm node vào TuyenDuong.xml")</button>
+                @if (dangSua is not null)
+                {
+                    <a class="nut nut-phu" asp-action="DuLieuXml" asp-route-bang="TuyenDuong">Hủy sửa</a>
+                }
+            </form>
+        </section>
+
+        <section class="the">
+            <div class="thanh-cong-cu-xml">
+                <h2>Dữ liệu đang lưu trong <code>TuyenDuong.xml</code> (@Model.DanhSachTuyenXml.Count tuyến)</h2>
+                @if (tepHienTai?.DaTonTai == true)
+                {
+                    <form asp-action="DongBoVeSql" method="post">
+                        <input type="hidden" name="bang" value="TuyenDuong" />
+                        <button type="submit" class="nut nut-chinh nut-nho">Đồng bộ TuyenDuong.xml → SQL Server</button>
+                    </form>
+                }
+            </div>
+            <div class="bang-cuon">
+                <table>
+                    <thead>
+                        <tr><th>Mã</th><th>Điểm đi</th><th>Điểm đến</th><th>Quãng đường</th><th>Thao tác DOM</th></tr>
+                    </thead>
+                    <tbody>
+                        @if (Model.DanhSachTuyenXml.Count == 0)
+                        {
+                            <tr><td colspan="5" class="chu-mo">Chưa có dữ liệu trong <code>TuyenDuong.xml</code>. Bấm <strong>Xuất SQL → XML</strong> hoặc thêm mới ở biểu mẫu bên trái.</td></tr>
+                        }
+                        else
+                        {
+                            @foreach (var td in Model.DanhSachTuyenXml)
+                            {
+                                <tr>
+                                    <td>#@td.MaTuyen</td>
+                                    <td><strong>@td.DiemDi</strong></td>
+                                    <td><strong>@td.DiemDen</strong></td>
+                                    <td>@td.QuangDuongKm km</td>
+                                    <td>
+                                        <div class="nhom-nut-nho">
+                                            <a class="lien-ket" asp-action="DuLieuXml" asp-route-bang="TuyenDuong" asp-route-sua="@td.MaTuyen">Sửa</a>
+                                            <form asp-action="XoaTuyenXmlDom" method="post">
+                                                <input type="hidden" name="maTuyen" value="@td.MaTuyen" />
+                                                <button type="submit" class="nut nut-nho nut-xoa">Xóa</button>
+                                            </form>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+}
+
+<section class="the muc-nho">
+    <div class="thanh-cong-cu-xml">
+        <div>
+            <h2>2. Mã nguồn XML thô: <code>@(tepHienTai?.TenTep ?? Model.BangDangChon + ".xml")</code></h2>
+            <p class="chu-mo">Sinh tự động từ <code>XmlDocument</code> và kiểm tra hợp lệ với <code>@(tepHienTai?.TenSchema)</code>.</p>
+        </div>
+        @if (tepHienTai?.DaTonTai == true)
+        {
+            <div class="nhom-nut-nho">
+                <a class="nut nut-phu nut-nho" asp-action="TaiXml" asp-route-bang="@Model.BangDangChon" target="_blank" rel="noopener">Xem trên trình duyệt</a>
+                <a class="nut nut-phu nut-nho" asp-action="TaiXml" asp-route-bang="@Model.BangDangChon" asp-route-taiXuong="true">Tải tệp .xml</a>
+            </div>
+        }
+    </div>
+    @if (string.IsNullOrWhiteSpace(Model.NoiDungXmlTho))
+    {
+        <p class="chu-mo">Tệp chưa tồn tại. Hãy nhấn nút <strong>Xuất SQL → XML</strong> ở bảng phía trên để khởi tạo dữ liệu.</p>
+    }
+    else
+    {
+        <pre class="khung-xml">@Model.NoiDungXmlTho</pre>
+    }
+</section>

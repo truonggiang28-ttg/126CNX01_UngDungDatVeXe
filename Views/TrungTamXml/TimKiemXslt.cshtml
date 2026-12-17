@@ -1,0 +1,51 @@
+@model TimKiemXsltViewModel
+@{
+    ViewData["Title"] = "Tìm kiếm & Hiển thị XSLT";
+}
+<section class="dau-muc">
+    <span class="nhan">CÔNG NGHỆ XML · XSLT + XsltArgumentList</span>
+    <h1>Tìm kiếm XML &amp; kết xuất trình duyệt bằng XSLT</h1>
+    <p>Truyền tham số <code>TuKhoa</code> và <code>TrangThai</code> qua <code>XsltArgumentList</code> vào <code>XslCompiledTransform</code> để lọc dữ liệu trực tiếp từ tệp XML và kết xuất HTML lên trình duyệt.</p>
+</section>
+
+<div class="the muc-nho">
+    <form asp-action="TimKiemXslt" method="get" class="luoi-loc">
+        <label>Tệp dữ liệu XML
+            <select name="bang">
+                <option value="NhaXe" selected="@(Model.BangDangChon == "NhaXe")">NhaXe.xml (TimKiemNhaXe.xslt)</option>
+                <option value="TuyenDuong" selected="@(Model.BangDangChon == "TuyenDuong")">TuyenDuong.xml (TimKiemTuyenDuong.xslt)</option>
+                <option value="ChuyenXe" selected="@(Model.BangDangChon == "ChuyenXe")">ChuyenXe.xml (TimKiemChuyenXe.xslt)</option>
+                <option value="VeXe" selected="@(Model.BangDangChon == "VeXe")">VeXe.xml (TimKiemVeXe.xslt)</option>
+            </select>
+        </label>
+        <label>Từ khóa tìm kiếm (XSLT contains)
+            <input name="tuKhoa" value="@Model.TuKhoa" placeholder="Tên nhà xe, tuyến, biển số, mã vé..." />
+        </label>
+        <label>Lọc trạng thái (tùy bảng)
+            <select name="trangThai">
+                <option value="" selected="@(string.IsNullOrEmpty(Model.TrangThai))">Tất cả trạng thái</option>
+                <option value="true" selected="@(Model.TrangThai == "true")">Nhà xe: Đang hợp tác (true)</option>
+                <option value="false" selected="@(Model.TrangThai == "false")">Nhà xe: Tạm dừng (false)</option>
+                <option value="MoBan" selected="@(Model.TrangThai == "MoBan")">Chuyến xe: Mở bán (MoBan)</option>
+                <option value="TamDung" selected="@(Model.TrangThai == "TamDung")">Chuyến xe: Tạm dừng (TamDung)</option>
+                <option value="DaThanhToan" selected="@(Model.TrangThai == "DaThanhToan")">Vé xe: Đã thanh toán</option>
+                <option value="ChoThanhToan" selected="@(Model.TrangThai == "ChoThanhToan")">Vé xe: Chờ thanh toán</option>
+                <option value="DaHuy" selected="@(Model.TrangThai == "DaHuy")">Vé xe: Đã hủy</option>
+            </select>
+        </label>
+        <div class="nhom-nut-nho">
+            <button type="submit" class="nut nut-chinh">Tìm kiếm XSLT</button>
+            <a class="nut nut-phu"
+               asp-action="XemTrinhDuyetXslt"
+               asp-route-bang="@Model.BangDangChon"
+               asp-route-tuKhoa="@Model.TuKhoa"
+               asp-route-trangThai="@Model.TrangThai"
+               target="_blank"
+               rel="noopener">Hiển thị trang trình duyệt độc lập</a>
+        </div>
+    </form>
+</div>
+
+<p class="chu-mo">Đang biến đổi <code>App_Data/XmlDb/@Model.TenTepXml</code> bằng <code>Xml/Xslt/@Model.TenTepXslt</code>.</p>
+
+@Html.Raw(Model.KetQuaHtml)
