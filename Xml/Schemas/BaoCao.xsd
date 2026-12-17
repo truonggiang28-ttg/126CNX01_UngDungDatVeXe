@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="BaoCao">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="TongVe" type="xs:nonNegativeInteger"/>
+        <xs:element name="TongDoanhThu" type="xs:string"/>
+        <xs:element name="DanhSachTuyen">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Tuyen" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="TenTuyen" type="xs:string"/>
+                    <xs:element name="SoVe" type="xs:nonNegativeInteger"/>
+                    <xs:element name="DoanhThu" type="xs:string"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="loai" use="required">
+        <xs:simpleType>
+          <xs:restriction base="xs:string">
+            <xs:enumeration value="doanhthu"/>
+            <xs:enumeration value="tuyen"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:attribute>
+      <xs:attribute name="thang" type="xs:string" use="required"/>
+      <xs:attribute name="ngayTao" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

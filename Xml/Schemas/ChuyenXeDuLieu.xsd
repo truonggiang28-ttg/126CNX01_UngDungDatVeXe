@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="ChuoiKhongRong">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="1"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="GiaDuong">
+    <xs:restriction base="xs:decimal">
+      <xs:minExclusive value="0"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="TrangThaiChuyen">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="MoBan"/>
+      <xs:enumeration value="TamDung"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="DanhSachChuyenXe">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="ChuyenXe" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaChuyen" type="xs:nonNegativeInteger"/>
+              <xs:element name="MaTuyen" type="xs:positiveInteger"/>
+              <xs:element name="DiemDi" type="ChuoiKhongRong"/>
+              <xs:element name="DiemDen" type="ChuoiKhongRong"/>
+              <xs:element name="MaXe" type="xs:positiveInteger"/>
+              <xs:element name="TenNhaXe" type="ChuoiKhongRong"/>
+              <xs:element name="BienSo" type="ChuoiKhongRong"/>
+              <xs:element name="LoaiXe" type="ChuoiKhongRong"/>
+              <xs:element name="SoGhe" type="xs:positiveInteger"/>
+              <xs:element name="GioKhoiHanh" type="ChuoiKhongRong"/>
+              <xs:element name="GioDenDuKien" type="xs:string"/>
+              <xs:element name="GiaCoBan" type="GiaDuong"/>
+              <xs:element name="TrangThai" type="TrangThaiChuyen"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="ngayXuat" type="xs:string" use="required"/>
+      <xs:attribute name="nguon" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

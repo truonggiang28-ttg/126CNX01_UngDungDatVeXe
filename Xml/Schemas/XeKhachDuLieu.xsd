@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="ChuoiKhongRong">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="1"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SoGheHoTro">
+    <xs:restriction base="xs:positiveInteger">
+      <xs:enumeration value="8"/>
+      <xs:enumeration value="12"/>
+      <xs:enumeration value="16"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="DanhSachXeKhach">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="XeKhach" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaXe" type="xs:nonNegativeInteger"/>
+              <xs:element name="MaNhaXe" type="xs:positiveInteger"/>
+              <xs:element name="TenNhaXe" type="ChuoiKhongRong"/>
+              <xs:element name="BienSo" type="ChuoiKhongRong"/>
+              <xs:element name="LoaiXe" type="ChuoiKhongRong"/>
+              <xs:element name="SoGhe" type="SoGheHoTro"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="ngayXuat" type="xs:string" use="required"/>
+      <xs:attribute name="nguon" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
