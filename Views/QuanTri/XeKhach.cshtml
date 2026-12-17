@@ -1,0 +1,15 @@
+@model List<XeKhach>
+@{ ViewData["Title"]="Quản lý xe"; var cacNhaXe=(List<NhaXe>)ViewBag.CacNhaXe; var banGhi=Model.FirstOrDefault(t=>t.MaXe.ToString()==Context.Request.Query["sua"].ToString()); }
+<section class="dau-muc"><span class="nhan">QUẢN TRỊ</span><h1>Quản lý xe & sơ đồ ghế</h1><p>Quản lý phương tiện, nhà xe vận hành và sơ đồ 8, 12 hoặc 16 ghế.</p></section>
+
+<div class="luoi-quan-tri muc-nho"><section class="the"><h2>@(banGhi is null?"Thêm xe":"Sửa xe")</h2><form asp-action="LuuXe" method="post" class="bieu-mau">
+<input type="hidden" name="MaXe" value="@(banGhi?.MaXe ?? 0)" />
+<label>Nhà xe<select name="MaNhaXe" required>@foreach(var nhaXe in cacNhaXe){<option value="@nhaXe.MaNhaXe" selected="@(nhaXe.MaNhaXe==banGhi?.MaNhaXe)">@nhaXe.TenNhaXe</option>}</select></label>
+<label>Biển số<input name="BienSo" value="@(banGhi?.BienSo)" required /></label>
+<label>Loại xe<input name="LoaiXe" value="@(banGhi?.LoaiXe)" placeholder="Ghế nằm 16 chỗ" required /></label>
+<label>Số ghế<select name="SoGhe">@foreach(var soGhe in new[]{8,12,16}){<option value="@soGhe" selected="@(soGhe==(banGhi?.SoGhe??12))">@soGhe chỗ</option>}</select></label>
+<button class="nut nut-chinh">Lưu xe</button>
+@if (banGhi is not null) { <a class="nut nut-phu" asp-action="XeKhach">Hủy sửa · Thêm mới</a> }
+</form></section><section class="the"><h2>Danh sách xe (@Model.Count)</h2><div class="bang-cuon"><table><thead><tr><th>Biển số</th><th>Nhà xe</th><th>Loại / Ghế</th><th></th></tr></thead><tbody>
+@foreach(var xe in Model){<tr><td><strong>@xe.BienSo</strong></td><td>@xe.TenNhaXe</td><td>@xe.LoaiXe · @xe.SoGhe</td><td><a class="lien-ket" asp-action="XeKhach" asp-route-sua="@xe.MaXe">Sửa</a></td></tr>}
+</tbody></table></div></section></div>

@@ -1,0 +1,7 @@
+@model string
+@{ ViewData["Title"]="Báo cáo XML/XSLT"; }
+<section class="dau-muc"><span class="nhan">QUẢN TRỊ · XML & XSLT</span><h1>Báo cáo vận hành</h1><p>Theo dõi doanh thu, số vé và những tuyến được đặt nhiều nhất theo tháng.</p></section>
+
+<div class="the bo-loc bo-loc-bao-cao muc-nho"><form asp-action="BaoCao" method="get" class="luoi-loc"><label>Loại báo cáo<select name="loai"><option value="doanhthu" selected="@(ViewBag.Loai=="doanhthu")">Doanh thu theo tháng</option><option value="tuyen" selected="@(ViewBag.Loai=="tuyen")">Tuyến đông khách trong tháng</option></select></label><label>Tháng báo cáo<input type="month" name="thang" value="@ViewBag.Thang" required /></label><button class="nut nut-chinh">Tạo lại báo cáo</button></form></div>
+@Html.Raw(Model)
+

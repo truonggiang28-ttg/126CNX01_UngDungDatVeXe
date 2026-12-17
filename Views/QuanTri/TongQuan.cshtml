@@ -1,0 +1,17 @@
+@{ ViewData["Title"] = "Quản trị DGVeRe"; }
+<section class="dau-muc"><span class="nhan">KHÔNG GIAN QUẢN TRỊ</span><h1>Trung tâm điều hành</h1><p>Nhà xe, chuyến đi và hành khách — mọi thông tin trong cùng một góc nhìn.</p></section>
+<div class="luoi-the luoi-4">
+    <article class="the-thong-ke"><span>Nhà xe hợp tác</span><strong>@ViewBag.SoNhaXe</strong><small>Đơn vị khai thác</small></article>
+    <article class="the-thong-ke"><span>Chuyến xe</span><strong>@ViewBag.SoChuyen</strong><small>Chuyến trong hệ thống</small></article>
+    <article class="the-thong-ke"><span>Vé đặt chỗ</span><strong>@ViewBag.SoVe</strong><small>Vé đã được ghi nhận</small></article>
+    <article class="the-thong-ke nhan-canh-bao"><span>Cảnh báo chưa xử lý</span><strong>@ViewBag.SoCanhBao</strong><a asp-action="BaoCaoKhan">Kiểm tra ngay →</a></article>
+</div>
+<div class="tieu-de-hang muc"><div><span class="nhan">CÔNG VIỆC HẰNG NGÀY</span><h2>Thao tác điều hành</h2></div></div>
+<div class="lien-ket-quan-tri">
+    <a class="loi-tat" asp-action="ChuyenXe"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "bus")</span><span><strong>Quản lý lịch chạy</strong><small>Tạo chuyến, chỉnh giờ và giá vé →</small></span></a>
+    <a class="loi-tat" asp-action="VeXe"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "ticket")</span><span><strong>Vé & thanh toán</strong><small>Tra cứu hành khách, cập nhật vé →</small></span></a>
+    <a class="loi-tat" asp-action="TramDung"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "pin")</span><span><strong>Điểm đón & điểm trả</strong><small>Thiết lập điểm dừng theo tuyến →</small></span></a>
+    <a class="loi-tat" asp-action="BaoCao"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "chart")</span><span><strong>Báo cáo vận hành</strong><small>Theo dõi doanh thu và tuyến xe →</small></span></a>
+    <a class="loi-tat" asp-controller="TrungTamXml" asp-action="DuLieuXml"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "database")</span><span><strong>Trung tâm Công nghệ XML</strong><small>SQL ↔ XML DOM, XSD, XSLT, Web Service &amp; RSS →</small></span></a>
+</div>
+<section class="the muc-nho"><div class="dau-the"><span class="bieu-tuong-nen">@await Html.PartialAsync("_BieuTuong", "shield")</span><div><h2>Theo dõi an toàn hành trình</h2><p>Kiểm tra thông báo của hành khách và xác minh cùng nhà xe.</p></div></div><div class="tieu-de-hang"><p class="chu-mo">Số cảnh báo trên thanh điều hướng cập nhật mỗi 20 giây. Mở danh sách để xem nội dung và ghi nhận hướng xử lý.</p><a class="nut nut-phu" asp-action="BaoCaoKhan">Mở trung tâm cảnh báo</a></div></section>

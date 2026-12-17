@@ -1,0 +1,18 @@
+@model List<NhaXe>
+@{ ViewData["Title"]="Nhà xe hợp tác"; }
+<section class="dau-muc"><span class="nhan">QUẢN TRỊ</span><h1>Nhà xe hợp tác</h1><p>Quản lý đơn vị khai thác. Mỗi xe được gắn với một nhà xe.</p></section>
+
+<div class="luoi-quan-tri muc-nho"><section class="the"><h2>@(Context.Request.Query.ContainsKey("sua") ? "Cập nhật nhà xe" : "Thêm nhà xe")</h2>
+@{ var banGhi = Model.FirstOrDefault(t => t.MaNhaXe.ToString() == Context.Request.Query["sua"].ToString()); }
+<form asp-action="LuuNhaXe" method="post" class="bieu-mau">
+ <input type="hidden" name="MaNhaXe" value="@(banGhi?.MaNhaXe ?? 0)" />
+ <label>Tên nhà xe<input name="TenNhaXe" value="@(banGhi?.TenNhaXe)" maxlength="120" required /></label>
+ <label>Số điện thoại<input name="SoDienThoai" value="@(banGhi?.SoDienThoai)" maxlength="20" /></label>
+ <label>Mô tả<textarea name="MoTa" rows="3" maxlength="300">@(banGhi?.MoTa)</textarea></label>
+ <label class="dong-tich"><input type="checkbox" name="DangHopTac" value="true" checked="@(banGhi?.DangHopTac ?? true)" /><input type="hidden" name="DangHopTac" value="false" /> Đang hợp tác</label>
+ <button class="nut nut-chinh" type="submit">Lưu nhà xe</button>
+
+@if (banGhi is not null) { <a class="nut nut-phu" asp-action="NhaXe">Hủy sửa · Thêm mới</a> }
+</form></section><section class="the"><h2>Danh sách nhà xe (@Model.Count)</h2><div class="bang-cuon"><table><thead><tr><th>Nhà xe</th><th>Liên hệ</th><th>Trạng thái</th><th></th></tr></thead><tbody>
+@foreach(var nhaXe in Model){<tr><td><strong>@nhaXe.TenNhaXe</strong><small>@nhaXe.MoTa</small></td><td>@nhaXe.SoDienThoai</td><td>@(nhaXe.DangHopTac ? "Đang hợp tác" : "Tạm dừng")</td><td><a class="lien-ket" asp-action="NhaXe" asp-route-sua="@nhaXe.MaNhaXe">Sửa</a></td></tr>}
+</tbody></table></div></section></div>

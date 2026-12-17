@@ -1,0 +1,32 @@
+@{
+    var boDieuKhien = ViewContext.RouteData.Values["controller"]?.ToString() ?? "";
+    var mucDangMo = ViewContext.RouteData.Values["action"]?.ToString() ?? "";
+}
+<nav class="menu-quan-tri" aria-label="Quản lý DGVeRe">
+    <a asp-controller="QuanTri" asp-action="TongQuan" aria-current="@(boDieuKhien == "QuanTri" && mucDangMo == "TongQuan" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "grid") Tổng quan</a>
+    <a asp-controller="QuanTri" asp-action="NhaXe" aria-current="@(boDieuKhien == "QuanTri" && mucDangMo == "NhaXe" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "building") Nhà xe hợp tác</a>
+    <a asp-controller="QuanTri" asp-action="TuyenDuong" aria-current="@(boDieuKhien == "QuanTri" && mucDangMo == "TuyenDuong" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "route") Tuyến đường</a>
+    <a asp-controller="QuanTri" asp-action="TramDung" aria-current="@(boDieuKhien == "QuanTri" && mucDangMo == "TramDung" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "pin") Trạm dừng</a>
+    <a asp-controller="QuanTri" asp-action="XeKhach" aria-current="@(boDieuKhien == "QuanTri" && mucDangMo == "XeKhach" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "bus") Xe &amp; sơ đồ ghế</a>
+    <a asp-controller="QuanTri" asp-action="ChuyenXe" aria-current="@(boDieuKhien == "QuanTri" && mucDangMo == "ChuyenXe" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "clock") Chuyến xe</a>
+    <a asp-controller="QuanTri" asp-action="VeXe" aria-current="@(boDieuKhien == "QuanTri" && mucDangMo == "VeXe" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "ticket") Vé &amp; thanh toán</a>
+    <a asp-controller="QuanTri" asp-action="BaoCaoKhan" class="menu-canh-bao" aria-current="@(boDieuKhien == "QuanTri" && mucDangMo == "BaoCaoKhan" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "alert") Cảnh báo khẩn <span class="dem-canh-bao" id="dem-canh-bao" aria-live="polite"></span></a>
+    <a asp-controller="QuanTri" asp-action="BaoCao" aria-current="@(boDieuKhien == "QuanTri" && mucDangMo == "BaoCao" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "chart") Báo cáo XML</a>
+    <div class="nhom-menu-xml">CÔNG NGHỆ XML</div>
+    <a asp-controller="TrungTamXml" asp-action="DuLieuXml" aria-current="@(boDieuKhien == "TrungTamXml" && mucDangMo == "DuLieuXml" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "database") CSDL ↔ XML (DOM)</a>
+    <a asp-controller="TrungTamXml" asp-action="QuyTacGiaVe" aria-current="@(boDieuKhien == "TrungTamXml" && mucDangMo == "QuyTacGiaVe" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "code") Quy tắc giá XML</a>
+    <a asp-controller="TrungTamXml" asp-action="TimKiemXslt" aria-current="@(boDieuKhien == "TrungTamXml" && mucDangMo == "TimKiemXslt" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "search") Tìm kiếm XSLT</a>
+    <a asp-controller="TrungTamXml" asp-action="KiemTraXsd" aria-current="@(boDieuKhien == "TrungTamXml" && mucDangMo == "KiemTraXsd" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "shield") Kiểm tra XSD</a>
+    <a asp-controller="TrungTamXml" asp-action="DichVuRss" aria-current="@(boDieuKhien == "TrungTamXml" && mucDangMo == "DichVuRss" ? "page" : null)">@await Html.PartialAsync("_BieuTuong", "rss") Web Service &amp; RSS</a>
+</nav>
+<script>
+(() => {
+ const nhan=document.getElementById('dem-canh-bao');
+ const capNhat=async() => {try {const ketQua=await fetch('@Url.Action("DemCanhBao","QuanTri")',{cache:'no-store'});
+     if (!ketQua.ok) return;const duLieu=await ketQua.json();
+     nhan.textContent=duLieu.soLuong>0?String(duLieu.soLuong):'';
+     nhan.setAttribute('aria-label',`${duLieu.soLuong} cảnh báo chưa xử lý`);
+   }catch { /* Mất mạng: giữ nguyên nội dung cũ và thử lại lượt sau. */ }};
+ capNhat();setInterval(capNhat,20000);
+})();
+</script>

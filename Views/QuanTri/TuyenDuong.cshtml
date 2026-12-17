@@ -1,0 +1,17 @@
+@model List<TuyenDuong>
+@{ ViewData["Title"]="Tuyến đường"; var tinhThanh=(List<string>)ViewBag.TinhThanh; var banGhi=Model.FirstOrDefault(t=>t.MaTuyen.ToString()==Context.Request.Query["sua"].ToString()); }
+<section class="dau-muc"><span class="nhan">QUẢN TRỊ</span><h1>Quản lý tuyến đường</h1><p>Định nghĩa hành trình và khoảng cách vận chuyển.</p></section>
+
+<div class="luoi-quan-tri muc-nho"><section class="the"><h2>@(banGhi is null ? "Thêm tuyến" : "Sửa tuyến")</h2><form asp-action="LuuTuyen" method="post" class="bieu-mau">
+<input name="MaTuyen" type="hidden" value="@(banGhi?.MaTuyen ?? 0)" />
+<label>Tỉnh/thành đi<select name="DiemDi" required><option value="">Chọn tỉnh/thành</option>
+@foreach(var tinh in tinhThanh){<option value="@tinh" selected="@(banGhi?.DiemDi==tinh)">@tinh</option>}</select></label>
+<label>Tỉnh/thành đến<select name="DiemDen" required><option value="">Chọn tỉnh/thành</option>
+@foreach(var tinh in tinhThanh){<option value="@tinh" selected="@(banGhi?.DiemDen==tinh)">@tinh</option>}</select></label>
+<label>Quãng đường (km)<input type="number" name="QuangDuongKm" min="1" value="@(banGhi?.QuangDuongKm ?? 100)" required /></label>
+<button class="nut nut-chinh">Lưu tuyến</button>
+@if (banGhi is not null) { <a class="nut nut-phu" asp-action="TuyenDuong">Hủy sửa · Thêm mới</a> }
+</form></section>
+<section class="the"><h2>Danh sách tuyến (@Model.Count)</h2><div class="bang-cuon"><table><thead><tr><th>Tuyến</th><th>Quãng đường</th><th></th></tr></thead><tbody>
+@foreach(var tuyen in Model){<tr><td><strong>@tuyen.DiemDi → @tuyen.DiemDen</strong></td><td>@tuyen.QuangDuongKm km</td><td><a class="lien-ket" asp-route-sua="@tuyen.MaTuyen" asp-action="TuyenDuong">Sửa</a></td></tr>}
+</tbody></table></div></section></div>
